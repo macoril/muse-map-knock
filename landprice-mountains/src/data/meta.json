@@ -1,0 +1,35 @@
+{
+ "year": 2026,
+ "base_date": "2026-01-01",
+ "count": 1567,
+ "price_min": 210000,
+ "price_max": 67100000,
+ "price_median": 902000,
+ "height_formula": "height = 50 + t_log * 3200 (t_log: log10 min/max 正規化)",
+ "sparse": {
+  "median_area_km2": 0.3159,
+  "sparse_cells": 2,
+  "sparse_area_share_pct": 0.85,
+  "trigger_over_15pct": false
+ },
+ "top": {
+  "price": 67100000,
+  "ward": "中央",
+  "address": "銀座４－５－６",
+  "station": "銀座",
+  "station_m": 0,
+  "lon": 139.76522306,
+  "lat": 35.67182389
+ },
+ "valley": {
+  "price": 750000,
+  "ward": "新宿",
+  "address": "中井２－２７－１３",
+  "station": "中井",
+  "station_m": 790,
+  "lon": 139.68081306,
+  "lat": 35.71615361
+ },
+ "source": "国土交通省国土数値情報（地価公示データ）を加工して作成",
+ "license": "CC BY 4.0"
+}
