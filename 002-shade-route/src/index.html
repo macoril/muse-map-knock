@@ -25,7 +25,7 @@
   input[type=range] { width: 100%; }
   .ticks { display: flex; justify-content: space-between; font-size: 10px; color: #889; }
   .notice { border-radius: 8px; padding: 8px; font-size: 12px; margin-top: 8px; display: none; }
-  #lowsun { background: #fff3cd; border: 1px solid #e6c860; }
+  #sun-note { background: #fff3cd; border: 1px solid #e6c860; }
   #route-error { background: #fde8e8; border: 1px solid #e2a0a0; }
   #loading { background: #eef2f7; border: 1px solid #c3cede; }
   .card { border: 1px solid #dde; border-radius: 8px; padding: 8px 10px; margin-bottom: 6px; font-size: 13px; }
@@ -54,7 +54,7 @@
     <div><span id="time-label">--:--</span> <span id="sun-label"></span></div>
     <input type="range" id="time" min="0" max="24" step="1" value="16" aria-label="時刻スライダー（7時から19時、30分刻み）">
     <div class="ticks"><span>7:00</span><span>10:00</span><span>13:00</span><span>16:00</span><span>19:00</span></div>
-    <div id="lowsun" class="notice">🌇 この時刻は太陽が低すぎるため、影を表示しません（実際には影が長くなる時間帯ですが、長くなりすぎて計算が当てにならないため）。「日陰がない」という意味ではありません。</div>
+    <div id="sun-note" class="notice"></div>
 
     <h2>目的地（東京駅から）</h2>
     <div class="dest-btns" id="dests"></div>
@@ -63,6 +63,13 @@
     <div id="loading" class="notice">ルートを取得しています…</div>
     <div id="route-error" class="notice">⚠️ ルートを取得できませんでした。時間をおいて目的地を選び直してください。（この状態では日陰率は表示しません）</div>
     <div id="cards" aria-live="polite"></div>
+
+    <details id="about">
+      <summary>この地図について（日陰率の計算方法）</summary>
+      <p>日陰率は、ルートを約 10m 間隔の点に区切り、その点のうち建物の影の中にある点の割合です。影は、建物の平面形状と高さに、その時刻の太陽の位置（高度・方位）から計算した影ポリゴンを重ねて判定しています。</p>
+      <p>対象エリアは東京駅周辺の約 1.2km 四方です。スタート（東京駅）と目的地が固定なのは、影を計算できる建物データがこの範囲分だけのためです。範囲を広げる・出発地と目的地を自由に選べるようにする改良は検討中です。</p>
+      <p>太陽高度が 0〜5 度の時刻は、影が長くなりすぎて日陰率の数値が当てにならないため、数値ではなく「ほぼ100%」と表示します。日没後の時刻は、太陽が出ていないため日陰率を 100% と表示します（どちらの場合も推奨のバッジは付けません）。</p>
+    </details>
   </section>
 </main>
 <footer>

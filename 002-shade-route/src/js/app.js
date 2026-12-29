@@ -19,7 +19,7 @@ const proj = makeProjection(CENTER[0], CENTER[1]);
 let buildingsXY = [];
 let excludedCount = 0;
 let shadows = null;
-let lowSun = false;
+let sunMode = "normal"; // "normal"（高度5度以上）/ "low"（0〜5度）/ "night"（日没後）
 let currentDest = "yurakucho";
 let routes = []; // {geometry: [[lon,lat]...], distance, duration}
 let step = 16;
@@ -37,7 +37,7 @@ function currentSun() {
 }
 
 function shadowGeoJSON() {
-  if (lowSun || !shadows) return { type: "FeatureCollection", features: [] };
+  if (sunMode === "night" || !shadows) return { type: "FeatureCollection", features: [] };
   const features = [];
   for (const s of shadows) {
     for (const poly of s.polys) {
@@ -53,12 +53,23 @@ function shadowGeoJSON() {
 
 function refreshShadows() {
   const sun = currentSun();
-  lowSun = sun.elevation < 5;
+  // 時刻の扱いは 3 区分（2026-12-29 本人判断）: 高度 5 度以上は通常計算／0〜5 度は影を出すが日陰率は「ほぼ100%」の
+  // 定性表示にする（影が長くなりすぎて数値が当てにならないため）／日没後は影なしで日陰率 100%
+  sunMode = sun.elevation < 0 ? "night" : sun.elevation < 5 ? "low" : "normal";
   $("time-label").textContent = fmtHour(step);
-  $("sun-label").textContent = lowSun ? "" : `太陽高度 ${sun.elevation.toFixed(0)}°`;
-  $("lowsun").style.display = lowSun ? "block" : "none";
+  $("sun-label").textContent = sunMode === "night" ? "" : `太陽高度 ${sun.elevation.toFixed(0)}°`;
+  const note = $("sun-note");
+  if (sunMode === "low") {
+    note.textContent = "🌇 太陽が低く、ほとんどが影になります。";
+    note.style.display = "block";
+  } else if (sunMode === "night") {
+    note.textContent = "🌙 日没後です。太陽が出ていないため、直射日光はありません。";
+    note.style.display = "block";
+  } else {
+    note.style.display = "none";
+  }
   const t0 = performance.now();
-  shadows = lowSun ? null : buildShadows(buildingsXY, sun.elevation, sun.azimuth, MAX_SHADOW_LEN);
+  shadows = sunMode === "night" ? null : buildShadows(buildingsXY, sun.elevation, sun.azimuth, MAX_SHADOW_LEN);
   const ms = performance.now() - t0;
   if (ms > 1000) console.warn(`影の再計算に ${ms.toFixed(0)}ms（目安 1 秒超: 事前計算方式への切替を検討）`);
   if (window.__map && window.__map.getSource("shadows")) {
@@ -73,10 +84,11 @@ function scoreRoutes() {
   if (!routes.length) return;
   const scored = routes.map((r) => ({
     ...r,
-    rate: lowSun || !shadows ? null : shadeRate(r.geometry.map((c) => proj.toXY(c)), shadows),
+    // low は定性表示（"low"）、night は 100。通常時のみ実計算する
+    rate: sunMode === "low" ? "low" : sunMode === "night" ? 100 : !shadows ? null : shadeRate(r.geometry.map((c) => proj.toXY(c)), shadows),
   }));
   let best = -1;
-  if (!lowSun) {
+  if (sunMode === "normal") {
     best = 0;
     for (let i = 1; i < scored.length; i++) {
       const a = scored[i], b = scored[best];
@@ -89,7 +101,7 @@ function scoreRoutes() {
     const dist = r.distance >= 1000 ? `${(r.distance / 1000).toFixed(1)}km` : `${Math.round(r.distance)}m`;
     const mins = Math.max(1, Math.round(r.duration / 60));
     div.innerHTML =
-      `候補${i + 1} <span class="rate">日陰率 ${r.rate === null ? "—" : r.rate + "%"}</span>` +
+      `候補${i + 1} <span class="rate">日陰率 ${r.rate === null ? "—" : r.rate === "low" ? "ほぼ100%" : r.rate + "%"}</span>` +
       (i === best ? '<span class="badge">いちばん日陰</span>' : "") +
       `<br><span class="meta">${dist}・徒歩 ${mins}分</span>`;
     cards.appendChild(div);
