@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日陰だけで駅までルート — shade-route</title>
+<link href="https://api.mapbox.com/mapbox-gl-js/v3.9.0/mapbox-gl.css" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Hiragino Sans", sans-serif; background: #f4f1ea; color: #223; }
+  header { padding: 10px 14px 6px; }
+  header h1 { font-size: 18px; margin: 0; }
+  header p { margin: 2px 0 0; font-size: 12px; color: #667; }
+  main { display: flex; gap: 10px; padding: 6px 14px; align-items: flex-start; }
+  #map-wrap { flex: 1 1 auto; min-width: 0; }
+  #map { width: 100%; height: 520px; border-radius: 10px; background: #e8e4d8; }
+  #panel { flex: 0 0 300px; background: #fff; border-radius: 10px; padding: 12px; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
+  #panel h2 { font-size: 13px; margin: 10px 0 6px; color: #556; }
+  #panel h2:first-child { margin-top: 0; }
+  .dest-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .dest-btns button { padding: 8px 4px; min-height: 42px; font-size: 13px; border: 1px solid #ccd; border-radius: 8px; background: #f7f8fa; cursor: pointer; }
+  .dest-btns button.active { background: #2b6cb0; color: #fff; border-color: #2b6cb0; }
+  #time-label { font-size: 20px; font-weight: 700; }
+  #sun-label { font-size: 12px; color: #667; }
+  input[type=range] { width: 100%; }
+  .ticks { display: flex; justify-content: space-between; font-size: 10px; color: #889; }
+  .notice { border-radius: 8px; padding: 8px; font-size: 12px; margin-top: 8px; display: none; }
+  #sun-note { background: #fff3cd; border: 1px solid #e6c860; }
+  #route-error { background: #fde8e8; border: 1px solid #e2a0a0; }
+  #loading { background: #eef2f7; border: 1px solid #c3cede; }
+  .card { border: 1px solid #dde; border-radius: 8px; padding: 8px 10px; margin-bottom: 6px; font-size: 13px; }
+  .card.recommended { border-color: #2b6cb0; background: #ebf4fb; }
+  .card .rate { font-size: 18px; font-weight: 700; }
+  .badge { background: #2b6cb0; color: #fff; font-size: 11px; border-radius: 8px; padding: 1px 7px; margin-left: 6px; }
+  .card .meta { color: #667; font-size: 12px; }
+  footer { padding: 4px 14px 16px; font-size: 11px; color: #667; line-height: 1.7; }
+  footer p { margin: 2px 0; }
+  @media (max-width: 760px) {
+    main { flex-direction: column; }
+    #panel { flex: none; width: 100%; }
+    #map { height: 380px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>☀️ 日陰だけで駅までルート</h1>
+  <p>東京駅周辺・夏の 1 日。時刻を動かすと建物の影が伸び縮みします。目的地を選ぶと、いちばん日陰なルートを推します。</p>
+</header>
+<main>
+  <div id="map-wrap"><div id="map"></div></div>
+  <section id="panel">
+    <h2>いまの時刻（夏・JST）</h2>
+    <div><span id="time-label">--:--</span> <span id="sun-label"></span></div>
+    <input type="range" id="time" min="0" max="24" step="1" value="16" aria-label="時刻スライダー（7時から19時、30分刻み）">
+    <div class="ticks"><span>7:00</span><span>10:00</span><span>13:00</span><span>16:00</span><span>19:00</span></div>
+    <div id="sun-note" class="notice"></div>
+
+    <h2>目的地（東京駅から）</h2>
+    <div class="dest-btns" id="dests"></div>
+
+    <h2>ルート候補と日陰率</h2>
+    <div id="loading" class="notice">ルートを取得しています…</div>
+    <div id="route-error" class="notice">⚠️ ルートを取得できませんでした。時間をおいて目的地を選び直してください。（この状態では日陰率は表示しません）</div>
+    <div id="cards" aria-live="polite"></div>
+
+    <details id="about">
+      <summary>この地図について（日陰率の計算方法）</summary>
+      <p>日陰率は、ルートを約 10m 間隔の点に区切り、その点のうち建物の影の中にある点の割合です。影は、建物の平面形状と高さに、その時刻の太陽の位置（高度・方位）から計算した影ポリゴンを重ねて判定しています。</p>
+      <p>対象エリアは東京駅周辺の約 1.2km 四方です。スタート（東京駅）と目的地が固定なのは、影を計算できる建物データがこの範囲分だけのためです。範囲を広げる・出発地と目的地を自由に選べるようにする改良は検討中です。</p>
+      <p>太陽高度が 0〜5 度の時刻は、影が長くなりすぎて日陰率の数値が当てにならないため、数値ではなく「ほぼ100%」と表示します。日没後の時刻は、太陽が出ていないため日陰率を 100% と表示します（どちらの場合も推奨のバッジは付けません）。</p>
+    </details>
+  </section>
+</main>
+<footer>
+  <p>出典：国土交通省 PLATEAU ウェブサイトの 3D 都市モデル（建築物）を使用しています。建物データは PLATEAU CityGML 2020 をもとに indigo-lab が変換・公開している MVT データセット（CC BY 4.0）から抽出しました ／ 地図・ルート: © Mapbox © OpenStreetMap</p>
+  <p>⚠️ 日陰率は建物の影のみの簡易計算です。樹木・雲・地形は含みません。熱中症対策など安全の判断には使えません。</p>
+  <p>建物は LOD1（箱型）モデルで計算しており、屋根の形は反映していません。高さ情報のない建物 <span id="excluded-count">-</span> 件は影の計算に入っていません。</p>
+</footer>
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.9.0/mapbox-gl.js"></script>
+<script src="config.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
