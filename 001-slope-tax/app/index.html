@@ -53,8 +53,26 @@
 <body>
 <header>
   <h1>坂道税マップ</h1>
-  <p>坂は、住む人から見えない税金を取る ― 値札＋坂道税＝実質価格で比べる（文京区 目白台〜音羽エリア）。「坂道税」は時間と体力を換算したコストの比喩で、実際に徴収される税金ではありません</p>
+  <p>坂は、住む人から見えない税金を取る ― 値札＋坂道税＝実質価格で比べる（文京区 目白台〜音羽／神楽坂／麻布十番〜六本木・元麻布の3エリア）。「坂道税」は時間と体力を換算したコストの比喩で、実際に徴収される税金ではありません</p>
 </header>
+
+<div style="padding:12px 20px 0">
+  <div class="card" style="border-left:4px solid var(--accent)">
+    <h2 style="margin:0 0 6px;font-size:14px">坂道税とは</h2>
+    <p style="margin:0;font-size:13px;line-height:1.8">上り坂で余分にかかる時間と体力を、円に換算した「見えないコスト」です。実際に払う税金ではなく、値札や家賃に足して比べるための比喩です。<br>
+    ポイントは、<b>下りで速くなる分は差し引かない（還付なし）</b>こと。買い物帰りの荷物の重さや、家賃なら往復×30日の積み重ねで効いてきます。</p>
+  </div>
+  <details class="card" style="margin-top:10px">
+    <summary>坂道税の考え方（くわしく）</summary>
+    <div class="body">
+      家賃や値札は「平らな世界」の価格で書かれています。駅から徒歩8分と書いてあっても、その8分が全部ゆるい上り坂なら、平坦な8分より時間も体力も余分にかかります。その余分を数字にして値札に足し算できる形にしたのが坂道税です。<br>
+      1. 上りも下りも、平坦より遅くなる分だけを数えます。下りで速くなる分は差し引かない（還付しない）のが、この作品の「税」らしいところです<br>
+      2. 買い物帰りの荷物は重さとして計算に入るので、重い買い物ほど坂の効き方が変わります<br>
+      3. 家賃シナリオでは往復×30日で月額に換算します。小さな坂でも、毎日積み重なると無視できない額になることがあります<br>
+      計算の式・係数・出典と「時間単価は統計値ではなく設定値」といった前提は、下の「前提を見る（式・係数・出典・限界）」にまとめてあります
+    </div>
+  </details>
+</div>
 
 <main>
   <section>
@@ -82,8 +100,11 @@
       </div>
       <label>出発地（駅）</label>
       <select id="start"></select>
-      <label>比べる2件</label>
-      <select id="pair"></select>
+      <label>比べる2件（行き先A／行き先B）</label>
+      <select id="pair-a"></select>
+      <select id="pair-b" style="margin-top:6px"></select>
+      <label>おすすめペア</label>
+      <div class="seg" id="presets"></div>
       <label>荷物（復路）</label>
       <div class="seg" id="load"></div>
       <label>方向</label>
@@ -119,7 +140,25 @@
 // トークンを入れると Mapbox GL JS 表示に切り替わる。config.js が無い／空の間は
 // Leaflet + OSM タイルで表示する。シークレットトークンは絶対に入れないこと。
 const CONFIG = { mapboxAccessToken: (window.SLOPE_TAX_CONFIG && window.SLOPE_TAX_CONFIG.mapboxAccessToken) || '' };
-const state = { scenario:'shop', start:'mejiro', pair:0, load:5, direction:'round', wage:1200, weight:55 };
+const state = { scenario:'shop', start:'mejiro', selA:0, selB:1, load:5, direction:'round', wage:1200, weight:55 };
+// おすすめペア: [行き先Aの終点ID, 行き先Bの終点ID, ラベル]（出発地×シナリオ別）
+const PRESETS = {
+  'mejiro:shop': [['ricos-mejirodai','seven-otowa','坂の上の安い店 vs 平坦な店'], ['maruetsu-gokokuji','peacock-mejiro','護国寺 vs 目白の高台']],
+  'gokokuji:shop': [['ricos-mejirodai','natlawson-edogawabashi','坂の上 vs 谷あいの店'], ['maruetsu-gokokuji','seven-takada','駅近 vs 高台']],
+  'ushigome-kagurazaka:shop': [['maibasu-edogawabashi','cups-kagurazaka','坂の下の安い店 vs 駅前'], ['famima-yarai','seven-edogawabashi-k','高台 vs 谷あい']],
+  'kagurazaka:shop': [['maibasu-suidobashi','famima-ushigome','坂の下 vs 駅前'], ['lawson-wakamiya','famima-sakashita','高台の南 vs 谷あいの北']],
+  'azabu-juban:shop': [['maibasu-motoazabu','seven-azabujuban','仙台坂の上の安い店 vs 駅前'], ['meijiya-roppongi','lawson-azabujuban','六本木の高台 vs 駅前']],
+};
+const endId = r => r.route_id.split('__')[1];
+function applyPreset(idx){
+  const routes = currentRoutes();
+  const p = (PRESETS[state.start + ':' + state.scenario] || [])[idx];
+  if (!p) return;
+  const ia = routes.findIndex(r => endId(r) === p[0]);
+  const ib = routes.findIndex(r => endId(r) === p[1]);
+  if (ia >= 0 && ib >= 0){ state.selA = ia; state.selB = ib; }
+}
+function resetSelection(){ state.selA = 0; state.selB = 1; applyPreset(0); }
 let DATA = null, map = null, routeLayers = [], glMap = null, glMarkers = [];
 
 const $ = id => document.getElementById(id);
@@ -180,13 +219,22 @@ function render(){
   $('tab-rent').classList.toggle('on', state.scenario === 'rent');
 
   const routes = currentRoutes();
-  const pairSel = $('pair');
-  const pairs = [];
-  for (let i = 0; i < routes.length; i++) for (let j = i+1; j < routes.length; j++) pairs.push([i,j]);
-  if (state.pair >= pairs.length) state.pair = 0;
-  pairSel.innerHTML = pairs.map((p,idx) => `<option value="${idx}" ${idx===state.pair?'selected':''}>${routes[p[0]].to} ／ ${routes[p[1]].to}</option>`).join('');
-  const [ia, ib] = pairs[state.pair] || [0,1];
-  const A = routes[ia], B = routes[ib];
+  if (state.selA >= routes.length) state.selA = 0;
+  if (state.selB >= routes.length || state.selB === state.selA) state.selB = state.selA === 0 ? 1 : 0;
+  const optsHtml = sel => routes.map((r,idx) => `<option value="${idx}" ${idx===sel?'selected':''}>${r.to}</option>`).join('');
+  $('pair-a').innerHTML = optsHtml(state.selA);
+  $('pair-b').innerHTML = optsHtml(state.selB);
+  const presets = PRESETS[state.start + ':' + state.scenario] || [];
+  const pEl = $('presets'); pEl.innerHTML = '';
+  presets.forEach((p, idx) => {
+    const b = document.createElement('button');
+    b.textContent = p[2];
+    if (endId(routes[state.selA]) === p[0] && endId(routes[state.selB]) === p[1]) b.classList.add('on');
+    b.onclick = () => { applyPreset(idx); render(); };
+    pEl.appendChild(b);
+  });
+  pEl.style.display = presets.length ? '' : 'none';
+  const A = routes[state.selA], B = routes[state.selB];
 
   // 家賃シナリオは月額換算の前提として常に往復で計算する（Step 5 検証で検出）
   const opts = { weightKg: state.weight, loadKg: state.load, direction: state.scenario === 'rent' ? 'round' : state.direction };
@@ -303,12 +351,21 @@ async function init(){
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '© OpenStreetMap contributors' }).addTo(map);
   }
   const stSel = $('start');
-  stSel.innerHTML = Object.entries(DATA.starts).map(([k,v]) => `<option value="${k}">${v.name}</option>`).join('');
-  stSel.onchange = () => { state.start = stSel.value; state.pair = 0; render(); };
-  $('pair').onchange = e => { state.pair = +e.target.value; render(); };
-  $('tab-shop').onclick = () => { state.scenario = 'shop'; state.pair = 0; render(); };
-  $('tab-rent').onclick = () => { state.scenario = 'rent'; state.pair = 0; render(); };
+  let lastArea = null, groups = '';
+  for (const [k, v] of Object.entries(DATA.starts)){
+    if (v.area !== lastArea){ if (lastArea !== null) groups += '</optgroup>'; groups += `<optgroup label="${v.area || ''}">`; lastArea = v.area; }
+    groups += `<option value="${k}">${v.name}</option>`;
+  }
+  if (lastArea !== null) groups += '</optgroup>';
+  stSel.innerHTML = groups;
+  stSel.value = state.start;
+  stSel.onchange = () => { state.start = stSel.value; resetSelection(); render(); };
+  $('pair-a').onchange = e => { state.selA = +e.target.value; if (state.selB === state.selA) state.selB = state.selA === 0 ? 1 : 0; render(); };
+  $('pair-b').onchange = e => { state.selB = +e.target.value; if (state.selB === state.selA) state.selA = state.selB === 0 ? 1 : 0; render(); };
+  $('tab-shop').onclick = () => { state.scenario = 'shop'; resetSelection(); render(); };
+  $('tab-rent').onclick = () => { state.scenario = 'rent'; resetSelection(); render(); };
   $('attribution').textContent = `標高: ${DATA.meta.elev_source} ・ ルート: ${DATA.meta.route_source} ・ 地図: © OpenStreetMap contributors ・ データ作成: ${DATA.meta.created_at}`;
+  resetSelection();
   render();
 }
 init();

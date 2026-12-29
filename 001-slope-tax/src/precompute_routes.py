@@ -18,19 +18,49 @@ UA = {"User-Agent": "slope-tax-precompute/1.0 (personal project)"}
 JST = timezone(timedelta(hours=9))
 
 STARTS = {
-    "mejiro": {"name": "目白駅", "lat": 35.7211919, "lon": 139.7064645},
-    "gokokuji": {"name": "護国寺駅", "lat": 35.7190787, "lon": 139.7274629},
+    "mejiro": {"name": "目白駅", "area": "文京区 目白台〜音羽", "lat": 35.7211919, "lon": 139.7064645},
+    "gokokuji": {"name": "護国寺駅", "area": "文京区 目白台〜音羽", "lat": 35.7190787, "lon": 139.7274629},
+    "ushigome-kagurazaka": {"name": "牛込神楽坂駅", "area": "神楽坂", "lat": 35.70372, "lon": 139.73595},
+    "kagurazaka": {"name": "神楽坂駅", "area": "神楽坂", "lat": 35.70418, "lon": 139.73537},
+    "azabu-juban": {"name": "麻布十番駅", "area": "麻布十番〜六本木・元麻布", "lat": 35.65636, "lon": 139.73661},
 }
-# 終点（買い物）: OSM実在POI
+# 終点（買い物）: OSM実在POI。2026-12-29 の拡充分は Overpass で取得し、標高で
+# 高所・低所・中間に分散する機械選定（07-brushup-plan.md の再検討で確定した選定基準）
 SHOPS = {
-    "maruetsu-gokokuji": {"name": "マルエツプチ（護国寺エリア）", "lat": 35.7196253, "lon": 139.7268704, "sample_price_yen": 798},
-    "seven-otowa": {"name": "セブン-イレブン（音羽エリア）", "lat": 35.7186399, "lon": 139.7225109, "sample_price_yen": 880},
-    "ricos-mejirodai": {"name": "リコス（目白台エリア）", "lat": 35.7183887, "lon": 139.7150396, "sample_price_yen": 760},
+    "maruetsu-gokokuji": {"name": "マルエツプチ（護国寺エリア）", "area": "文京区 目白台〜音羽", "lat": 35.7196253, "lon": 139.7268704, "sample_price_yen": 798},
+    "seven-otowa": {"name": "セブン-イレブン（音羽エリア）", "area": "文京区 目白台〜音羽", "lat": 35.7186399, "lon": 139.7225109, "sample_price_yen": 880},
+    "ricos-mejirodai": {"name": "リコス（目白台エリア）", "area": "文京区 目白台〜音羽", "lat": 35.7183887, "lon": 139.7150396, "sample_price_yen": 760},
+    "peacock-mejiro": {"name": "ピーコック（目白エリア）", "area": "文京区 目白台〜音羽", "lat": 35.72205, "lon": 139.70010, "sample_price_yen": 920},
+    "seven-takada": {"name": "セブン-イレブン（目白・高田エリア）", "area": "文京区 目白台〜音羽", "lat": 35.72692, "lon": 139.70301, "sample_price_yen": 860},
+    "newdays-mejiro": {"name": "NewDays（目白駅）", "area": "文京区 目白台〜音羽", "lat": 35.72125, "lon": 139.70651, "sample_price_yen": 780},
+    "natlawson-edogawabashi": {"name": "ナチュラルローソン（江戸川橋エリア）", "area": "文京区 目白台〜音羽", "lat": 35.71122, "lon": 139.73107, "sample_price_yen": 890},
+    "famima-edogawabashi": {"name": "ファミリーマート（江戸川橋エリア）", "area": "文京区 目白台〜音羽", "lat": 35.71118, "lon": 139.73160, "sample_price_yen": 810},
+    "famima-yarai": {"name": "ファミリーマート（神楽坂・矢来エリア）", "area": "神楽坂", "lat": 35.70141, "lon": 139.73292, "sample_price_yen": 830},
+    "cups-kagurazaka": {"name": "カップス神楽坂（神楽坂駅前）", "area": "神楽坂", "lat": 35.70400, "lon": 139.73526, "sample_price_yen": 760},
+    "lawson-wakamiya": {"name": "ローソン（神楽坂・若宮エリア）", "area": "神楽坂", "lat": 35.69963, "lon": 139.73212, "sample_price_yen": 840},
+    "famima-ushigome": {"name": "ファミリーマート（牛込神楽坂駅前）", "area": "神楽坂", "lat": 35.70372, "lon": 139.73582, "sample_price_yen": 850},
+    "seven-edogawabashi-k": {"name": "セブン-イレブン（神楽坂・江戸川橋エリア）", "area": "神楽坂", "lat": 35.71055, "lon": 139.74031, "sample_price_yen": 870},
+    "famima-sakashita": {"name": "ファミリーマート（神楽坂・坂下エリア）", "area": "神楽坂", "lat": 35.70698, "lon": 139.73984, "sample_price_yen": 820},
+    "maibasu-suidobashi": {"name": "まいばすけっと（神楽坂・水道橋方面エリア）", "area": "神楽坂", "lat": 35.70815, "lon": 139.73313, "sample_price_yen": 710},
+    "maibasu-edogawabashi": {"name": "まいばすけっと（神楽坂・江戸川橋エリア）", "area": "神楽坂", "lat": 35.70808, "lon": 139.74037, "sample_price_yen": 730},
+    "meijiya-roppongi": {"name": "明治屋（六本木エリア）", "area": "麻布十番〜六本木・元麻布", "lat": 35.66242, "lon": 139.72987, "sample_price_yen": 980},
+    "maibasu-motoazabu": {"name": "まいばすけっと（元麻布・仙台坂上エリア）", "area": "麻布十番〜六本木・元麻布", "lat": 35.65828, "lon": 139.72710, "sample_price_yen": 698},
+    "seven-motoazabu": {"name": "セブン-イレブン（元麻布エリア）", "area": "麻布十番〜六本木・元麻布", "lat": 35.65626, "lon": 139.72635, "sample_price_yen": 880},
+    "famima-minamiazabu": {"name": "ファミリーマート（南麻布エリア）", "area": "麻布十番〜六本木・元麻布", "lat": 35.65206, "lon": 139.72932, "sample_price_yen": 830},
+    "lawson-azabujuban": {"name": "ローソン（麻布十番駅前エリア）", "area": "麻布十番〜六本木・元麻布", "lat": 35.65629, "lon": 139.73621, "sample_price_yen": 840},
+    "seven-azabujuban": {"name": "セブン-イレブン（麻布十番エリア）", "area": "麻布十番〜六本木・元麻布", "lat": 35.65485, "lon": 139.73671, "sample_price_yen": 860},
+    "seven-takanawa": {"name": "セブン-イレブン（高輪エリア）", "area": "麻布十番〜六本木・元麻布", "lat": 35.64794, "lon": 139.74480, "sample_price_yen": 870},
+    "maibasu-takanawa": {"name": "まいばすけっと（高輪エリア）", "area": "麻布十番〜六本木・元麻布", "lat": 35.64875, "lon": 139.74593, "sample_price_yen": 720},
 }
-# 終点（家賃サンプル）: 実在物件ではない代表点
+# 終点（家賃サンプル）: 実在物件ではない代表点。2026-12-29 の拡充分は公共地点
+# （公園・神社等）の座標を代表点に使い、高所と低所に1件ずつ置いた
 HOUSING = {
-    "housing-x": {"name": "サンプル物件X（目白台・坂の上）", "lat": 35.7158, "lon": 139.7183, "sample_rent_yen": 72000, "display_walk_min": 8},
-    "housing-y": {"name": "サンプル物件Y（音羽・平坦）", "lat": 35.7203, "lon": 139.7243, "sample_rent_yen": 78000, "display_walk_min": 10},
+    "housing-x": {"name": "サンプル物件X（目白台・坂の上）", "area": "文京区 目白台〜音羽", "lat": 35.7158, "lon": 139.7183, "sample_rent_yen": 72000, "display_walk_min": 8},
+    "housing-y": {"name": "サンプル物件Y（音羽・平坦）", "area": "文京区 目白台〜音羽", "lat": 35.7203, "lon": 139.7243, "sample_rent_yen": 78000, "display_walk_min": 10},
+    "housing-p": {"name": "サンプル物件P（神楽坂・坂の上）", "area": "神楽坂", "lat": 35.69940, "lon": 139.73081, "sample_rent_yen": 88000, "display_walk_min": 9},
+    "housing-q": {"name": "サンプル物件Q（神楽坂・坂の下）", "area": "神楽坂", "lat": 35.70875, "lon": 139.73264, "sample_rent_yen": 82000, "display_walk_min": 8},
+    "housing-z": {"name": "サンプル物件Z（六本木・高台）", "area": "麻布十番〜六本木・元麻布", "lat": 35.66228, "lon": 139.72885, "sample_rent_yen": 118000, "display_walk_min": 14},
+    "housing-w": {"name": "サンプル物件W（麻布十番・平坦）", "area": "麻布十番〜六本木・元麻布", "lat": 35.65423, "lon": 139.74539, "sample_rent_yen": 96000, "display_walk_min": 11},
 }
 
 RESAMPLE_M = 30.0
@@ -123,6 +153,8 @@ def main():
     routes = []
     for sid, s in STARTS.items():
         for eid, e in SHOPS.items():
+            if e["area"] != s["area"]:
+                continue
             r = build_route(f"{sid}__{eid}", s, e)
             r["kind"] = "shop"
             r["sample_price_yen"] = e["sample_price_yen"]
@@ -130,6 +162,8 @@ def main():
             print("done", r["route_id"], r["distance_m"], "m, segs", len(r["segments"]), flush=True)
     for sid, s in STARTS.items():
         for eid, e in HOUSING.items():
+            if e["area"] != s["area"]:
+                continue
             r = build_route(f"{sid}__{eid}", s, e)
             r["kind"] = "housing"
             r["sample_rent_yen"] = e["sample_rent_yen"]
