@@ -29616,6 +29616,7871 @@
    "kind": "housing",
    "sample_rent_yen": 96000,
    "display_walk_min": 11
+  },
+  {
+   "route_id": "mejiro__housing-a",
+   "from": "目白駅",
+   "to": "サンプル物件A（目白・高台）",
+   "distance_m": 635,
+   "elev_gain_m": 6.9,
+   "elev_loss_m": -2.7,
+   "segments": [
+    {
+     "distance_m": 26.6,
+     "elev_start_m": 28.6,
+     "elev_end_m": 29.7,
+     "grade": 0.0432,
+     "coords": [
+      [
+       35.721197,
+       139.706446
+      ],
+      [
+       35.721384,
+       139.70663
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 23.2,
+     "elev_start_m": 29.7,
+     "elev_end_m": 31.7,
+     "grade": 0.0861,
+     "coords": [
+      [
+       35.721384,
+       139.70663
+      ],
+      [
+       35.721591,
+       139.706594
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 23.6,
+     "elev_start_m": 31.7,
+     "elev_end_m": 31.4,
+     "grade": -0.0141,
+     "coords": [
+      [
+       35.721591,
+       139.706594
+      ],
+      [
+       35.721763,
+       139.706442
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 21.0,
+     "elev_start_m": 31.4,
+     "elev_end_m": 31.0,
+     "grade": -0.0159,
+     "coords": [
+      [
+       35.721763,
+       139.706442
+      ],
+      [
+       35.721934,
+       139.706343
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.0,
+     "elev_end_m": 31.2,
+     "grade": 0.0044,
+     "coords": [
+      [
+       35.721934,
+       139.706343
+      ],
+      [
+       35.722059,
+       139.706048
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 22.0,
+     "elev_start_m": 31.2,
+     "elev_end_m": 31.4,
+     "grade": 0.0121,
+     "coords": [
+      [
+       35.722059,
+       139.706048
+      ],
+      [
+       35.722257,
+       139.706046
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.4,
+     "elev_end_m": 31.7,
+     "grade": 0.0089,
+     "coords": [
+      [
+       35.722257,
+       139.706046
+      ],
+      [
+       35.722521,
+       139.706111
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 23.9,
+     "elev_start_m": 31.7,
+     "elev_end_m": 31.8,
+     "grade": 0.0042,
+     "coords": [
+      [
+       35.722521,
+       139.706111
+      ],
+      [
+       35.722723,
+       139.706021
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.8,
+     "elev_end_m": 31.8,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.722723,
+       139.706021
+      ],
+      [
+       35.722992,
+       139.706003
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.8,
+     "elev_end_m": 31.8,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.722992,
+       139.706003
+      ],
+      [
+       35.723262,
+       139.705986
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.8,
+     "elev_end_m": 31.8,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.723262,
+       139.705986
+      ],
+      [
+       35.723528,
+       139.705935
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.8,
+     "elev_end_m": 31.8,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.723528,
+       139.705935
+      ],
+      [
+       35.723797,
+       139.705913
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.8,
+     "elev_end_m": 31.9,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.723797,
+       139.705913
+      ],
+      [
+       35.724067,
+       139.705893
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.9,
+     "elev_end_m": 31.9,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.724067,
+       139.705893
+      ],
+      [
+       35.724336,
+       139.70589
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.9,
+     "elev_end_m": 31.9,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.724336,
+       139.70589
+      ],
+      [
+       35.724606,
+       139.705891
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 31.9,
+     "elev_end_m": 31.2,
+     "grade": -0.0223,
+     "coords": [
+      [
+       35.724606,
+       139.705891
+      ],
+      [
+       35.724875,
+       139.705884
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.2,
+     "elev_end_m": 30.5,
+     "grade": -0.0244,
+     "coords": [
+      [
+       35.724875,
+       139.705884
+      ],
+      [
+       35.725145,
+       139.705878
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.5,
+     "elev_end_m": 29.9,
+     "grade": -0.0189,
+     "coords": [
+      [
+       35.725145,
+       139.705878
+      ],
+      [
+       35.725414,
+       139.705874
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 29.9,
+     "elev_end_m": 30.2,
+     "grade": 0.0111,
+     "coords": [
+      [
+       35.725414,
+       139.705874
+      ],
+      [
+       35.725683,
+       139.705906
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.6,
+     "elev_start_m": 30.2,
+     "elev_end_m": 31.0,
+     "grade": 0.0248,
+     "coords": [
+      [
+       35.725683,
+       139.705906
+      ],
+      [
+       35.725948,
+       139.705927
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.0,
+     "elev_end_m": 31.8,
+     "grade": 0.0278,
+     "coords": [
+      [
+       35.725948,
+       139.705927
+      ],
+      [
+       35.72619,
+       139.70578
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 24.6,
+     "elev_start_m": 31.8,
+     "elev_end_m": 32.4,
+     "grade": 0.0258,
+     "coords": [
+      [
+       35.72619,
+       139.70578
+      ],
+      [
+       35.726265,
+       139.705524
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 20.3,
+     "elev_start_m": 32.4,
+     "elev_end_m": 32.8,
+     "grade": 0.0156,
+     "coords": [
+      [
+       35.726265,
+       139.705524
+      ],
+      [
+       35.726239,
+       139.705301
+      ]
+     ],
+     "suspect": false
+    }
+   ],
+   "kind": "housing",
+   "sample_rent_yen": 84000,
+   "display_walk_min": 8
+  },
+  {
+   "route_id": "mejiro__housing-b",
+   "from": "目白駅",
+   "to": "サンプル物件B（高田・低地寄り）",
+   "distance_m": 943,
+   "elev_gain_m": 5.1,
+   "elev_loss_m": -21.2,
+   "segments": [
+    {
+     "distance_m": 26.6,
+     "elev_start_m": 28.6,
+     "elev_end_m": 29.7,
+     "grade": 0.0432,
+     "coords": [
+      [
+       35.721197,
+       139.706446
+      ],
+      [
+       35.721384,
+       139.70663
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 19.6,
+     "elev_start_m": 29.7,
+     "elev_end_m": 31.7,
+     "grade": 0.1038,
+     "coords": [
+      [
+       35.721384,
+       139.70663
+      ],
+      [
+       35.721467,
+       139.706822
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.1,
+     "elev_start_m": 31.7,
+     "elev_end_m": 31.3,
+     "grade": -0.0154,
+     "coords": [
+      [
+       35.721467,
+       139.706822
+      ],
+      [
+       35.721306,
+       139.707062
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.3,
+     "elev_end_m": 30.2,
+     "grade": -0.0367,
+     "coords": [
+      [
+       35.721306,
+       139.707062
+      ],
+      [
+       35.721046,
+       139.70697
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.2,
+     "elev_end_m": 29.2,
+     "grade": -0.0322,
+     "coords": [
+      [
+       35.721046,
+       139.70697
+      ],
+      [
+       35.720787,
+       139.706879
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 29.2,
+     "elev_end_m": 28.0,
+     "grade": -0.0411,
+     "coords": [
+      [
+       35.720787,
+       139.706879
+      ],
+      [
+       35.720528,
+       139.706787
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 28.0,
+     "elev_end_m": 27.2,
+     "grade": -0.0267,
+     "coords": [
+      [
+       35.720528,
+       139.706787
+      ],
+      [
+       35.720268,
+       139.706696
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 27.2,
+     "elev_end_m": 26.2,
+     "grade": -0.0333,
+     "coords": [
+      [
+       35.720268,
+       139.706696
+      ],
+      [
+       35.720009,
+       139.706603
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 26.2,
+     "elev_end_m": 25.3,
+     "grade": -0.0289,
+     "coords": [
+      [
+       35.720009,
+       139.706603
+      ],
+      [
+       35.719751,
+       139.706507
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 25.3,
+     "elev_end_m": 24.4,
+     "grade": -0.0311,
+     "coords": [
+      [
+       35.719751,
+       139.706507
+      ],
+      [
+       35.719493,
+       139.706411
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 24.4,
+     "elev_end_m": 23.4,
+     "grade": -0.0322,
+     "coords": [
+      [
+       35.719493,
+       139.706411
+      ],
+      [
+       35.719236,
+       139.706311
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 23.4,
+     "elev_end_m": 22.5,
+     "grade": -0.0322,
+     "coords": [
+      [
+       35.719236,
+       139.706311
+      ],
+      [
+       35.718979,
+       139.706208
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 22.5,
+     "elev_end_m": 21.5,
+     "grade": -0.0333,
+     "coords": [
+      [
+       35.718979,
+       139.706208
+      ],
+      [
+       35.718722,
+       139.706106
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 21.5,
+     "elev_end_m": 20.5,
+     "grade": -0.0322,
+     "coords": [
+      [
+       35.718722,
+       139.706106
+      ],
+      [
+       35.718466,
+       139.706003
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 20.5,
+     "elev_end_m": 19.3,
+     "grade": -0.04,
+     "coords": [
+      [
+       35.718466,
+       139.706003
+      ],
+      [
+       35.718212,
+       139.70589
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 19.3,
+     "elev_end_m": 18.0,
+     "grade": -0.0433,
+     "coords": [
+      [
+       35.718212,
+       139.70589
+      ],
+      [
+       35.717953,
+       139.705799
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 18.0,
+     "elev_end_m": 16.8,
+     "grade": -0.0389,
+     "coords": [
+      [
+       35.717953,
+       139.705799
+      ],
+      [
+       35.717693,
+       139.705709
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 16.8,
+     "elev_end_m": 18.7,
+     "grade": 0.0622,
+     "coords": [
+      [
+       35.717693,
+       139.705709
+      ],
+      [
+       35.717433,
+       139.705618
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.3,
+     "elev_start_m": 18.7,
+     "elev_end_m": 18.4,
+     "grade": -0.0106,
+     "coords": [
+      [
+       35.717433,
+       139.705618
+      ],
+      [
+       35.717437,
+       139.705305
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.6,
+     "elev_start_m": 18.4,
+     "elev_end_m": 18.2,
+     "grade": -0.0079,
+     "coords": [
+      [
+       35.717437,
+       139.705305
+      ],
+      [
+       35.717459,
+       139.704978
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 18.2,
+     "elev_end_m": 15.4,
+     "grade": -0.0934,
+     "coords": [
+      [
+       35.717459,
+       139.704978
+      ],
+      [
+       35.717429,
+       139.704648
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.8,
+     "elev_start_m": 15.4,
+     "elev_end_m": 15.2,
+     "grade": -0.0056,
+     "coords": [
+      [
+       35.717429,
+       139.704648
+      ],
+      [
+       35.717371,
+       139.704326
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.8,
+     "elev_start_m": 15.2,
+     "elev_end_m": 15.2,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.717371,
+       139.704326
+      ],
+      [
+       35.717231,
+       139.704044
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.7,
+     "elev_start_m": 15.2,
+     "elev_end_m": 15.1,
+     "grade": -0.0022,
+     "coords": [
+      [
+       35.717231,
+       139.704044
+      ],
+      [
+       35.717101,
+       139.703757
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 22.8,
+     "elev_start_m": 15.1,
+     "elev_end_m": 14.7,
+     "grade": -0.0175,
+     "coords": [
+      [
+       35.717101,
+       139.703757
+      ],
+      [
+       35.716988,
+       139.703546
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 14.7,
+     "elev_end_m": 13.9,
+     "grade": -0.0256,
+     "coords": [
+      [
+       35.716988,
+       139.703546
+      ],
+      [
+       35.716728,
+       139.703464
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 13.9,
+     "elev_end_m": 13.1,
+     "grade": -0.0267,
+     "coords": [
+      [
+       35.716728,
+       139.703464
+      ],
+      [
+       35.71647,
+       139.703365
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 13.1,
+     "elev_end_m": 12.6,
+     "grade": -0.0167,
+     "coords": [
+      [
+       35.71647,
+       139.703365
+      ],
+      [
+       35.716213,
+       139.70327
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.6,
+     "elev_end_m": 12.4,
+     "grade": -0.0067,
+     "coords": [
+      [
+       35.716213,
+       139.70327
+      ],
+      [
+       35.715943,
+       139.703272
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.4,
+     "elev_end_m": 12.4,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.715943,
+       139.703272
+      ],
+      [
+       35.715674,
+       139.703286
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.4,
+     "elev_end_m": 12.4,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.715674,
+       139.703286
+      ],
+      [
+       35.715405,
+       139.703311
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 27.9,
+     "elev_start_m": 12.4,
+     "elev_end_m": 12.5,
+     "grade": 0.0024,
+     "coords": [
+      [
+       35.715405,
+       139.703311
+      ],
+      [
+       35.715228,
+       139.703092
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 11.2,
+     "elev_start_m": 12.5,
+     "elev_end_m": 12.5,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.715228,
+       139.703092
+      ],
+      [
+       35.715157,
+       139.703004
+      ]
+     ],
+     "suspect": false
+    }
+   ],
+   "kind": "housing",
+   "sample_rent_yen": 69000,
+   "display_walk_min": 12
+  },
+  {
+   "route_id": "gokokuji__housing-a",
+   "from": "護国寺駅",
+   "to": "サンプル物件A（目白・高台）",
+   "distance_m": 2699,
+   "elev_gain_m": 28.9,
+   "elev_loss_m": -9.4,
+   "segments": [
+    {
+     "distance_m": 19.7,
+     "elev_start_m": 13.3,
+     "elev_end_m": 13.7,
+     "grade": 0.022,
+     "coords": [
+      [
+       35.719075,
+       139.727451
+      ],
+      [
+       35.719206,
+       139.727305
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 13.7,
+     "elev_end_m": 14.7,
+     "grade": 0.0333,
+     "coords": [
+      [
+       35.719206,
+       139.727305
+      ],
+      [
+       35.719455,
+       139.727176
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 27.9,
+     "elev_start_m": 14.7,
+     "elev_end_m": 15.7,
+     "grade": 0.0359,
+     "coords": [
+      [
+       35.719455,
+       139.727176
+      ],
+      [
+       35.719634,
+       139.726961
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.5,
+     "elev_start_m": 15.7,
+     "elev_end_m": 16.3,
+     "grade": 0.0192,
+     "coords": [
+      [
+       35.719634,
+       139.726961
+      ],
+      [
+       35.719729,
+       139.726655
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 16.3,
+     "elev_end_m": 16.3,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.719729,
+       139.726655
+      ],
+      [
+       35.719639,
+       139.726342
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 16.3,
+     "elev_end_m": 16.0,
+     "grade": -0.01,
+     "coords": [
+      [
+       35.719639,
+       139.726342
+      ],
+      [
+       35.71955,
+       139.726028
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 16.0,
+     "elev_end_m": 15.8,
+     "grade": -0.0045,
+     "coords": [
+      [
+       35.71955,
+       139.726028
+      ],
+      [
+       35.719489,
+       139.725705
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 15.8,
+     "elev_end_m": 15.9,
+     "grade": 0.0022,
+     "coords": [
+      [
+       35.719489,
+       139.725705
+      ],
+      [
+       35.719464,
+       139.725375
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.3,
+     "elev_start_m": 15.9,
+     "elev_end_m": 16.3,
+     "grade": 0.0137,
+     "coords": [
+      [
+       35.719464,
+       139.725375
+      ],
+      [
+       35.719397,
+       139.725061
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 16.3,
+     "elev_end_m": 16.8,
+     "grade": 0.0178,
+     "coords": [
+      [
+       35.719397,
+       139.725061
+      ],
+      [
+       35.71928,
+       139.724762
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 27.5,
+     "elev_start_m": 16.8,
+     "elev_end_m": 17.6,
+     "grade": 0.0267,
+     "coords": [
+      [
+       35.71928,
+       139.724762
+      ],
+      [
+       35.719213,
+       139.724469
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.8,
+     "elev_start_m": 17.6,
+     "elev_end_m": 18.3,
+     "grade": 0.0246,
+     "coords": [
+      [
+       35.719213,
+       139.724469
+      ],
+      [
+       35.719108,
+       139.724165
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 18.3,
+     "elev_end_m": 19.2,
+     "grade": 0.03,
+     "coords": [
+      [
+       35.719108,
+       139.724165
+      ],
+      [
+       35.718972,
+       139.723879
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 19.2,
+     "elev_end_m": 20.3,
+     "grade": 0.0378,
+     "coords": [
+      [
+       35.718972,
+       139.723879
+      ],
+      [
+       35.718835,
+       139.723592
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 20.3,
+     "elev_end_m": 21.4,
+     "grade": 0.0356,
+     "coords": [
+      [
+       35.718835,
+       139.723592
+      ],
+      [
+       35.718693,
+       139.72331
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 21.4,
+     "elev_end_m": 22.0,
+     "grade": 0.0212,
+     "coords": [
+      [
+       35.718693,
+       139.72331
+      ],
+      [
+       35.718563,
+       139.72302
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 22.0,
+     "elev_end_m": 22.1,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.718563,
+       139.72302
+      ],
+      [
+       35.718452,
+       139.722718
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 22.1,
+     "elev_end_m": 21.8,
+     "grade": -0.0078,
+     "coords": [
+      [
+       35.718452,
+       139.722718
+      ],
+      [
+       35.71834,
+       139.722415
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 21.8,
+     "elev_end_m": 21.6,
+     "grade": -0.0089,
+     "coords": [
+      [
+       35.71834,
+       139.722415
+      ],
+      [
+       35.71823,
+       139.722112
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 21.6,
+     "elev_end_m": 21.4,
+     "grade": -0.0044,
+     "coords": [
+      [
+       35.71823,
+       139.722112
+      ],
+      [
+       35.718121,
+       139.721808
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 21.7,
+     "elev_start_m": 21.4,
+     "elev_end_m": 21.5,
+     "grade": 0.0031,
+     "coords": [
+      [
+       35.718121,
+       139.721808
+      ],
+      [
+       35.718221,
+       139.721603
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.7,
+     "elev_start_m": 21.5,
+     "elev_end_m": 21.8,
+     "grade": 0.0093,
+     "coords": [
+      [
+       35.718221,
+       139.721603
+      ],
+      [
+       35.718132,
+       139.721305
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 21.8,
+     "elev_end_m": 22.1,
+     "grade": 0.0111,
+     "coords": [
+      [
+       35.718132,
+       139.721305
+      ],
+      [
+       35.718026,
+       139.720999
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 22.1,
+     "elev_end_m": 22.4,
+     "grade": 0.0111,
+     "coords": [
+      [
+       35.718026,
+       139.720999
+      ],
+      [
+       35.71792,
+       139.720694
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 22.4,
+     "elev_end_m": 22.8,
+     "grade": 0.0133,
+     "coords": [
+      [
+       35.71792,
+       139.720694
+      ],
+      [
+       35.717813,
+       139.720389
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 22.8,
+     "elev_end_m": 23.5,
+     "grade": 0.0222,
+     "coords": [
+      [
+       35.717813,
+       139.720389
+      ],
+      [
+       35.717701,
+       139.720086
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 23.5,
+     "elev_end_m": 24.3,
+     "grade": 0.0278,
+     "coords": [
+      [
+       35.717701,
+       139.720086
+      ],
+      [
+       35.717591,
+       139.719783
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 24.3,
+     "elev_end_m": 25.3,
+     "grade": 0.0333,
+     "coords": [
+      [
+       35.717591,
+       139.719783
+      ],
+      [
+       35.717482,
+       139.719479
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 25.3,
+     "elev_end_m": 26.2,
+     "grade": 0.03,
+     "coords": [
+      [
+       35.717482,
+       139.719479
+      ],
+      [
+       35.717371,
+       139.719176
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 26.2,
+     "elev_end_m": 27.1,
+     "grade": 0.0289,
+     "coords": [
+      [
+       35.717371,
+       139.719176
+      ],
+      [
+       35.717261,
+       139.718873
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 27.1,
+     "elev_end_m": 27.9,
+     "grade": 0.0256,
+     "coords": [
+      [
+       35.717261,
+       139.718873
+      ],
+      [
+       35.717151,
+       139.718569
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 27.9,
+     "elev_end_m": 28.6,
+     "grade": 0.0256,
+     "coords": [
+      [
+       35.717151,
+       139.718569
+      ],
+      [
+       35.717036,
+       139.718269
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.0,
+     "elev_start_m": 28.6,
+     "elev_end_m": 29.3,
+     "grade": 0.0238,
+     "coords": [
+      [
+       35.717036,
+       139.718269
+      ],
+      [
+       35.717023,
+       139.71796
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 29.3,
+     "elev_end_m": 29.9,
+     "grade": 0.0189,
+     "coords": [
+      [
+       35.717023,
+       139.71796
+      ],
+      [
+       35.717137,
+       139.717659
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 29.9,
+     "elev_end_m": 30.3,
+     "grade": 0.0133,
+     "coords": [
+      [
+       35.717137,
+       139.717659
+      ],
+      [
+       35.717262,
+       139.717364
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.3,
+     "elev_end_m": 30.5,
+     "grade": 0.0078,
+     "coords": [
+      [
+       35.717262,
+       139.717364
+      ],
+      [
+       35.717391,
+       139.717072
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.5,
+     "elev_end_m": 30.6,
+     "grade": 0.0044,
+     "coords": [
+      [
+       35.717391,
+       139.717072
+      ],
+      [
+       35.717527,
+       139.716786
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.6,
+     "elev_end_m": 30.7,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.717527,
+       139.716786
+      ],
+      [
+       35.717669,
+       139.716503
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.7,
+     "elev_end_m": 30.7,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.717669,
+       139.716503
+      ],
+      [
+       35.717806,
+       139.716217
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.7,
+     "elev_end_m": 30.6,
+     "grade": -0.0022,
+     "coords": [
+      [
+       35.717806,
+       139.716217
+      ],
+      [
+       35.717929,
+       139.715921
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.6,
+     "elev_end_m": 30.5,
+     "grade": -0.0044,
+     "coords": [
+      [
+       35.717929,
+       139.715921
+      ],
+      [
+       35.718052,
+       139.715625
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.5,
+     "elev_end_m": 30.4,
+     "grade": -0.0044,
+     "coords": [
+      [
+       35.718052,
+       139.715625
+      ],
+      [
+       35.718175,
+       139.715329
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.4,
+     "elev_end_m": 30.3,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.718175,
+       139.715329
+      ],
+      [
+       35.718307,
+       139.71504
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.3,
+     "elev_end_m": 30.4,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.718307,
+       139.71504
+      ],
+      [
+       35.718435,
+       139.714747
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.4,
+     "elev_end_m": 30.4,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.718435,
+       139.714747
+      ],
+      [
+       35.718572,
+       139.714462
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.4,
+     "elev_end_m": 28.1,
+     "grade": -0.0745,
+     "coords": [
+      [
+       35.718572,
+       139.714462
+      ],
+      [
+       35.71871,
+       139.714176
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 28.1,
+     "elev_end_m": 26.0,
+     "grade": -0.0723,
+     "coords": [
+      [
+       35.71871,
+       139.714176
+      ],
+      [
+       35.718837,
+       139.713884
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 26.0,
+     "elev_end_m": 25.9,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.718837,
+       139.713884
+      ],
+      [
+       35.718967,
+       139.713592
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.4,
+     "elev_start_m": 25.9,
+     "elev_end_m": 28.1,
+     "grade": 0.0737,
+     "coords": [
+      [
+       35.718967,
+       139.713592
+      ],
+      [
+       35.719114,
+       139.713322
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.7,
+     "elev_start_m": 28.1,
+     "elev_end_m": 30.3,
+     "grade": 0.0768,
+     "coords": [
+      [
+       35.719114,
+       139.713322
+      ],
+      [
+       35.719209,
+       139.713027
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.3,
+     "elev_end_m": 30.5,
+     "grade": 0.0078,
+     "coords": [
+      [
+       35.719209,
+       139.713027
+      ],
+      [
+       35.719336,
+       139.712734
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.5,
+     "elev_end_m": 30.9,
+     "grade": 0.0122,
+     "coords": [
+      [
+       35.719336,
+       139.712734
+      ],
+      [
+       35.719466,
+       139.712443
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.9,
+     "elev_end_m": 31.3,
+     "grade": 0.0133,
+     "coords": [
+      [
+       35.719466,
+       139.712443
+      ],
+      [
+       35.719598,
+       139.712153
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.3,
+     "elev_end_m": 31.7,
+     "grade": 0.0122,
+     "coords": [
+      [
+       35.719598,
+       139.712153
+      ],
+      [
+       35.719728,
+       139.711862
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.7,
+     "elev_end_m": 31.9,
+     "grade": 0.0078,
+     "coords": [
+      [
+       35.719728,
+       139.711862
+      ],
+      [
+       35.719858,
+       139.711571
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.9,
+     "elev_end_m": 31.9,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.719858,
+       139.711571
+      ],
+      [
+       35.719967,
+       139.711267
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.9,
+     "elev_end_m": 31.9,
+     "grade": -0.0022,
+     "coords": [
+      [
+       35.719967,
+       139.711267
+      ],
+      [
+       35.720071,
+       139.71096
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.9,
+     "elev_end_m": 31.7,
+     "grade": -0.0044,
+     "coords": [
+      [
+       35.720071,
+       139.71096
+      ],
+      [
+       35.720177,
+       139.710655
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.7,
+     "elev_end_m": 31.7,
+     "grade": -0.0022,
+     "coords": [
+      [
+       35.720177,
+       139.710655
+      ],
+      [
+       35.720272,
+       139.710344
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.7,
+     "elev_end_m": 31.6,
+     "grade": -0.0033,
+     "coords": [
+      [
+       35.720272,
+       139.710344
+      ],
+      [
+       35.720362,
+       139.710031
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.6,
+     "elev_end_m": 31.5,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.720362,
+       139.710031
+      ],
+      [
+       35.720452,
+       139.709717
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.5,
+     "elev_end_m": 31.5,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.720452,
+       139.709717
+      ],
+      [
+       35.720542,
+       139.709404
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.5,
+     "elev_end_m": 31.5,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.720542,
+       139.709404
+      ],
+      [
+       35.720632,
+       139.709091
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.5,
+     "elev_end_m": 31.4,
+     "grade": -0.0022,
+     "coords": [
+      [
+       35.720632,
+       139.709091
+      ],
+      [
+       35.720722,
+       139.708777
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 31.4,
+     "elev_end_m": 31.3,
+     "grade": -0.0022,
+     "coords": [
+      [
+       35.720722,
+       139.708777
+      ],
+      [
+       35.72083,
+       139.708474
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.3,
+     "elev_end_m": 31.3,
+     "grade": -0.0022,
+     "coords": [
+      [
+       35.72083,
+       139.708474
+      ],
+      [
+       35.720976,
+       139.708194
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.3,
+     "elev_end_m": 31.2,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.720976,
+       139.708194
+      ],
+      [
+       35.721122,
+       139.707915
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.2,
+     "elev_end_m": 31.2,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.721122,
+       139.707915
+      ],
+      [
+       35.721269,
+       139.707636
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.2,
+     "elev_end_m": 31.3,
+     "grade": 0.0033,
+     "coords": [
+      [
+       35.721269,
+       139.707636
+      ],
+      [
+       35.721416,
+       139.707357
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.3,
+     "elev_end_m": 31.6,
+     "grade": 0.0089,
+     "coords": [
+      [
+       35.721416,
+       139.707357
+      ],
+      [
+       35.721558,
+       139.707075
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.6,
+     "elev_end_m": 31.5,
+     "grade": -0.0033,
+     "coords": [
+      [
+       35.721558,
+       139.707075
+      ],
+      [
+       35.721714,
+       139.706804
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 31.5,
+     "elev_end_m": 31.3,
+     "grade": -0.0056,
+     "coords": [
+      [
+       35.721714,
+       139.706804
+      ],
+      [
+       35.721859,
+       139.706525
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.3,
+     "elev_end_m": 31.0,
+     "grade": -0.0122,
+     "coords": [
+      [
+       35.721859,
+       139.706525
+      ],
+      [
+       35.721981,
+       139.706228
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.0,
+     "elev_start_m": 31.0,
+     "elev_end_m": 31.2,
+     "grade": 0.0069,
+     "coords": [
+      [
+       35.721981,
+       139.706228
+      ],
+      [
+       35.722111,
+       139.705949
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.7,
+     "elev_start_m": 31.2,
+     "elev_end_m": 31.5,
+     "grade": 0.0101,
+     "coords": [
+      [
+       35.722111,
+       139.705949
+      ],
+      [
+       35.722358,
+       139.706074
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 31.5,
+     "elev_end_m": 31.8,
+     "grade": 0.0111,
+     "coords": [
+      [
+       35.722358,
+       139.706074
+      ],
+      [
+       35.722625,
+       139.706119
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 24.4,
+     "elev_start_m": 31.8,
+     "elev_end_m": 31.9,
+     "grade": 0.0027,
+     "coords": [
+      [
+       35.722625,
+       139.706119
+      ],
+      [
+       35.722827,
+       139.706013
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.9,
+     "elev_end_m": 31.8,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.722827,
+       139.706013
+      ],
+      [
+       35.723096,
+       139.705997
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.8,
+     "elev_end_m": 31.8,
+     "grade": -0.0022,
+     "coords": [
+      [
+       35.723096,
+       139.705997
+      ],
+      [
+       35.723365,
+       139.70597
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 31.8,
+     "elev_end_m": 31.8,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.723365,
+       139.70597
+      ],
+      [
+       35.723632,
+       139.705926
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.8,
+     "elev_end_m": 31.8,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.723632,
+       139.705926
+      ],
+      [
+       35.723901,
+       139.705904
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.8,
+     "elev_end_m": 31.9,
+     "grade": 0.0022,
+     "coords": [
+      [
+       35.723901,
+       139.705904
+      ],
+      [
+       35.724171,
+       139.705891
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.9,
+     "elev_end_m": 31.9,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.724171,
+       139.705891
+      ],
+      [
+       35.724441,
+       139.70589
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 31.9,
+     "elev_end_m": 31.4,
+     "grade": -0.0156,
+     "coords": [
+      [
+       35.724441,
+       139.70589
+      ],
+      [
+       35.72471,
+       139.705887
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 31.4,
+     "elev_end_m": 30.7,
+     "grade": -0.0245,
+     "coords": [
+      [
+       35.72471,
+       139.705887
+      ],
+      [
+       35.724979,
+       139.705881
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.7,
+     "elev_end_m": 30.0,
+     "grade": -0.0222,
+     "coords": [
+      [
+       35.724979,
+       139.705881
+      ],
+      [
+       35.725249,
+       139.705876
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.0,
+     "elev_end_m": 30.0,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.725249,
+       139.705876
+      ],
+      [
+       35.725518,
+       139.705882
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 30.0,
+     "elev_end_m": 30.6,
+     "grade": 0.0178,
+     "coords": [
+      [
+       35.725518,
+       139.705882
+      ],
+      [
+       35.725786,
+       139.705921
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.8,
+     "elev_start_m": 30.6,
+     "elev_end_m": 31.4,
+     "grade": 0.0278,
+     "coords": [
+      [
+       35.725786,
+       139.705921
+      ],
+      [
+       35.726042,
+       139.705871
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 31.4,
+     "elev_end_m": 32.1,
+     "grade": 0.0256,
+     "coords": [
+      [
+       35.726042,
+       139.705871
+      ],
+      [
+       35.726283,
+       139.705722
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.6,
+     "elev_start_m": 32.1,
+     "elev_end_m": 32.6,
+     "grade": 0.0169,
+     "coords": [
+      [
+       35.726283,
+       139.705722
+      ],
+      [
+       35.72625,
+       139.705397
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 8.7,
+     "elev_start_m": 32.6,
+     "elev_end_m": 32.8,
+     "grade": 0.0191,
+     "coords": [
+      [
+       35.72625,
+       139.705397
+      ],
+      [
+       35.726239,
+       139.705301
+      ]
+     ],
+     "suspect": false
+    }
+   ],
+   "kind": "housing",
+   "sample_rent_yen": 84000,
+   "display_walk_min": 34
+  },
+  {
+   "route_id": "gokokuji__housing-b",
+   "from": "護国寺駅",
+   "to": "サンプル物件B（高田・低地寄り）",
+   "distance_m": 2535,
+   "elev_gain_m": 20.8,
+   "elev_loss_m": -21.6,
+   "segments": [
+    {
+     "distance_m": 19.7,
+     "elev_start_m": 13.3,
+     "elev_end_m": 13.7,
+     "grade": 0.022,
+     "coords": [
+      [
+       35.719075,
+       139.727451
+      ],
+      [
+       35.719206,
+       139.727305
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 13.7,
+     "elev_end_m": 14.7,
+     "grade": 0.0333,
+     "coords": [
+      [
+       35.719206,
+       139.727305
+      ],
+      [
+       35.719455,
+       139.727176
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 27.9,
+     "elev_start_m": 14.7,
+     "elev_end_m": 15.7,
+     "grade": 0.0359,
+     "coords": [
+      [
+       35.719455,
+       139.727176
+      ],
+      [
+       35.719634,
+       139.726961
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.5,
+     "elev_start_m": 15.7,
+     "elev_end_m": 16.3,
+     "grade": 0.0192,
+     "coords": [
+      [
+       35.719634,
+       139.726961
+      ],
+      [
+       35.719729,
+       139.726655
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 16.3,
+     "elev_end_m": 16.3,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.719729,
+       139.726655
+      ],
+      [
+       35.719639,
+       139.726342
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 16.3,
+     "elev_end_m": 16.0,
+     "grade": -0.01,
+     "coords": [
+      [
+       35.719639,
+       139.726342
+      ],
+      [
+       35.71955,
+       139.726028
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 16.0,
+     "elev_end_m": 15.8,
+     "grade": -0.0045,
+     "coords": [
+      [
+       35.71955,
+       139.726028
+      ],
+      [
+       35.719489,
+       139.725705
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 15.8,
+     "elev_end_m": 15.9,
+     "grade": 0.0022,
+     "coords": [
+      [
+       35.719489,
+       139.725705
+      ],
+      [
+       35.719464,
+       139.725375
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.3,
+     "elev_start_m": 15.9,
+     "elev_end_m": 16.3,
+     "grade": 0.0137,
+     "coords": [
+      [
+       35.719464,
+       139.725375
+      ],
+      [
+       35.719397,
+       139.725061
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 16.3,
+     "elev_end_m": 16.8,
+     "grade": 0.0178,
+     "coords": [
+      [
+       35.719397,
+       139.725061
+      ],
+      [
+       35.71928,
+       139.724762
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 27.5,
+     "elev_start_m": 16.8,
+     "elev_end_m": 17.6,
+     "grade": 0.0267,
+     "coords": [
+      [
+       35.71928,
+       139.724762
+      ],
+      [
+       35.719213,
+       139.724469
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.8,
+     "elev_start_m": 17.6,
+     "elev_end_m": 18.3,
+     "grade": 0.0246,
+     "coords": [
+      [
+       35.719213,
+       139.724469
+      ],
+      [
+       35.719108,
+       139.724165
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 18.3,
+     "elev_end_m": 19.2,
+     "grade": 0.03,
+     "coords": [
+      [
+       35.719108,
+       139.724165
+      ],
+      [
+       35.718972,
+       139.723879
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 19.2,
+     "elev_end_m": 20.3,
+     "grade": 0.0378,
+     "coords": [
+      [
+       35.718972,
+       139.723879
+      ],
+      [
+       35.718835,
+       139.723592
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 20.3,
+     "elev_end_m": 21.4,
+     "grade": 0.0356,
+     "coords": [
+      [
+       35.718835,
+       139.723592
+      ],
+      [
+       35.718693,
+       139.72331
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 21.4,
+     "elev_end_m": 22.0,
+     "grade": 0.0212,
+     "coords": [
+      [
+       35.718693,
+       139.72331
+      ],
+      [
+       35.718563,
+       139.72302
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 22.0,
+     "elev_end_m": 22.1,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.718563,
+       139.72302
+      ],
+      [
+       35.718452,
+       139.722718
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 22.1,
+     "elev_end_m": 21.8,
+     "grade": -0.0078,
+     "coords": [
+      [
+       35.718452,
+       139.722718
+      ],
+      [
+       35.71834,
+       139.722415
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 21.8,
+     "elev_end_m": 21.6,
+     "grade": -0.0089,
+     "coords": [
+      [
+       35.71834,
+       139.722415
+      ],
+      [
+       35.71823,
+       139.722112
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 21.6,
+     "elev_end_m": 21.5,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.71823,
+       139.722112
+      ],
+      [
+       35.718121,
+       139.721808
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 21.5,
+     "elev_end_m": 21.7,
+     "grade": 0.0056,
+     "coords": [
+      [
+       35.718121,
+       139.721808
+      ],
+      [
+       35.718011,
+       139.721504
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 21.7,
+     "elev_end_m": 22.0,
+     "grade": 0.0111,
+     "coords": [
+      [
+       35.718011,
+       139.721504
+      ],
+      [
+       35.717901,
+       139.721201
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 22.0,
+     "elev_end_m": 22.4,
+     "grade": 0.0111,
+     "coords": [
+      [
+       35.717901,
+       139.721201
+      ],
+      [
+       35.717792,
+       139.720897
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 22.4,
+     "elev_end_m": 22.7,
+     "grade": 0.0122,
+     "coords": [
+      [
+       35.717792,
+       139.720897
+      ],
+      [
+       35.717683,
+       139.720593
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 22.7,
+     "elev_end_m": 23.3,
+     "grade": 0.019,
+     "coords": [
+      [
+       35.717683,
+       139.720593
+      ],
+      [
+       35.717562,
+       139.720297
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.8,
+     "elev_start_m": 23.3,
+     "elev_end_m": 24.1,
+     "grade": 0.0257,
+     "coords": [
+      [
+       35.717562,
+       139.720297
+      ],
+      [
+       35.717467,
+       139.719989
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 24.1,
+     "elev_end_m": 25.0,
+     "grade": 0.03,
+     "coords": [
+      [
+       35.717467,
+       139.719989
+      ],
+      [
+       35.717357,
+       139.719685
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 25.0,
+     "elev_end_m": 25.9,
+     "grade": 0.0322,
+     "coords": [
+      [
+       35.717357,
+       139.719685
+      ],
+      [
+       35.717247,
+       139.719382
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 25.9,
+     "elev_end_m": 26.8,
+     "grade": 0.0289,
+     "coords": [
+      [
+       35.717247,
+       139.719382
+      ],
+      [
+       35.717137,
+       139.719078
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 26.8,
+     "elev_end_m": 27.6,
+     "grade": 0.0278,
+     "coords": [
+      [
+       35.717137,
+       139.719078
+      ],
+      [
+       35.717026,
+       139.718775
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 27.6,
+     "elev_end_m": 28.4,
+     "grade": 0.0244,
+     "coords": [
+      [
+       35.717026,
+       139.718775
+      ],
+      [
+       35.716915,
+       139.718473
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 26.1,
+     "elev_start_m": 28.4,
+     "elev_end_m": 29.0,
+     "grade": 0.0243,
+     "coords": [
+      [
+       35.716915,
+       139.718473
+      ],
+      [
+       35.716786,
+       139.718231
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 23.8,
+     "elev_start_m": 29.0,
+     "elev_end_m": 29.1,
+     "grade": 0.0042,
+     "coords": [
+      [
+       35.716786,
+       139.718231
+      ],
+      [
+       35.71685,
+       139.717979
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 24.7,
+     "elev_start_m": 29.1,
+     "elev_end_m": 27.0,
+     "grade": -0.0851,
+     "coords": [
+      [
+       35.71685,
+       139.717979
+      ],
+      [
+       35.716699,
+       139.717779
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 27.0,
+     "elev_end_m": 23.0,
+     "grade": -0.1322,
+     "coords": [
+      [
+       35.716699,
+       139.717779
+      ],
+      [
+       35.716468,
+       139.717606
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 23.0,
+     "elev_end_m": 18.1,
+     "grade": -0.1644,
+     "coords": [
+      [
+       35.716468,
+       139.717606
+      ],
+      [
+       35.716238,
+       139.717433
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 18.1,
+     "elev_end_m": 14.8,
+     "grade": -0.1111,
+     "coords": [
+      [
+       35.716238,
+       139.717433
+      ],
+      [
+       35.716007,
+       139.717261
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 14.8,
+     "elev_end_m": 12.8,
+     "grade": -0.0644,
+     "coords": [
+      [
+       35.716007,
+       139.717261
+      ],
+      [
+       35.715776,
+       139.717088
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 12.8,
+     "elev_end_m": 12.1,
+     "grade": -0.0257,
+     "coords": [
+      [
+       35.715776,
+       139.717088
+      ],
+      [
+       35.715545,
+       139.716921
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.1,
+     "elev_end_m": 11.6,
+     "grade": -0.0167,
+     "coords": [
+      [
+       35.715545,
+       139.716921
+      ],
+      [
+       35.715442,
+       139.716614
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 11.6,
+     "elev_end_m": 11.3,
+     "grade": -0.01,
+     "coords": [
+      [
+       35.715442,
+       139.716614
+      ],
+      [
+       35.715338,
+       139.716307
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 11.3,
+     "elev_end_m": 10.9,
+     "grade": -0.0133,
+     "coords": [
+      [
+       35.715338,
+       139.716307
+      ],
+      [
+       35.715229,
+       139.716003
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 10.9,
+     "elev_end_m": 10.5,
+     "grade": -0.0122,
+     "coords": [
+      [
+       35.715229,
+       139.716003
+      ],
+      [
+       35.715126,
+       139.715696
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 10.5,
+     "elev_end_m": 10.1,
+     "grade": -0.0144,
+     "coords": [
+      [
+       35.715126,
+       139.715696
+      ],
+      [
+       35.715026,
+       139.715387
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 10.1,
+     "elev_end_m": 9.8,
+     "grade": -0.0089,
+     "coords": [
+      [
+       35.715026,
+       139.715387
+      ],
+      [
+       35.714934,
+       139.715075
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.8,
+     "elev_end_m": 9.5,
+     "grade": -0.01,
+     "coords": [
+      [
+       35.714934,
+       139.715075
+      ],
+      [
+       35.714862,
+       139.714755
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 25.7,
+     "elev_start_m": 9.5,
+     "elev_end_m": 9.4,
+     "grade": -0.0052,
+     "coords": [
+      [
+       35.714862,
+       139.714755
+      ],
+      [
+       35.714786,
+       139.714486
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.4,
+     "elev_end_m": 9.2,
+     "grade": -0.0044,
+     "coords": [
+      [
+       35.714786,
+       139.714486
+      ],
+      [
+       35.714907,
+       139.714189
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.2,
+     "elev_end_m": 9.2,
+     "grade": -0.0022,
+     "coords": [
+      [
+       35.714907,
+       139.714189
+      ],
+      [
+       35.715044,
+       139.713903
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.8,
+     "elev_start_m": 9.2,
+     "elev_end_m": 9.2,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.715044,
+       139.713903
+      ],
+      [
+       35.715143,
+       139.713597
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.2,
+     "elev_end_m": 9.2,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.715143,
+       139.713597
+      ],
+      [
+       35.715225,
+       139.71328
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.2,
+     "elev_end_m": 9.2,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.715225,
+       139.71328
+      ],
+      [
+       35.715306,
+       139.712963
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.2,
+     "elev_end_m": 9.3,
+     "grade": 0.0044,
+     "coords": [
+      [
+       35.715306,
+       139.712963
+      ],
+      [
+       35.71538,
+       139.712643
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.3,
+     "elev_end_m": 9.7,
+     "grade": 0.0111,
+     "coords": [
+      [
+       35.71538,
+       139.712643
+      ],
+      [
+       35.715454,
+       139.712324
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.8,
+     "elev_start_m": 9.7,
+     "elev_end_m": 9.9,
+     "grade": 0.0067,
+     "coords": [
+      [
+       35.715454,
+       139.712324
+      ],
+      [
+       35.715505,
+       139.712
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.9,
+     "elev_end_m": 9.8,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.715505,
+       139.712
+      ],
+      [
+       35.715517,
+       139.711668
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.8,
+     "elev_end_m": 9.7,
+     "grade": -0.0044,
+     "coords": [
+      [
+       35.715517,
+       139.711668
+      ],
+      [
+       35.715532,
+       139.711336
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.7,
+     "elev_end_m": 9.7,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.715532,
+       139.711336
+      ],
+      [
+       35.71555,
+       139.711005
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.7,
+     "elev_end_m": 9.9,
+     "grade": 0.0067,
+     "coords": [
+      [
+       35.71555,
+       139.711005
+      ],
+      [
+       35.715563,
+       139.710673
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.9,
+     "elev_end_m": 10.1,
+     "grade": 0.0067,
+     "coords": [
+      [
+       35.715563,
+       139.710673
+      ],
+      [
+       35.715579,
+       139.710341
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 10.1,
+     "elev_end_m": 10.4,
+     "grade": 0.01,
+     "coords": [
+      [
+       35.715579,
+       139.710341
+      ],
+      [
+       35.715595,
+       139.710009
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 10.4,
+     "elev_end_m": 10.7,
+     "grade": 0.01,
+     "coords": [
+      [
+       35.715595,
+       139.710009
+      ],
+      [
+       35.715611,
+       139.709678
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 10.7,
+     "elev_end_m": 11.0,
+     "grade": 0.01,
+     "coords": [
+      [
+       35.715611,
+       139.709678
+      ],
+      [
+       35.715624,
+       139.709346
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 11.0,
+     "elev_end_m": 11.2,
+     "grade": 0.0078,
+     "coords": [
+      [
+       35.715624,
+       139.709346
+      ],
+      [
+       35.715633,
+       139.709014
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 11.2,
+     "elev_end_m": 11.4,
+     "grade": 0.0067,
+     "coords": [
+      [
+       35.715633,
+       139.709014
+      ],
+      [
+       35.715642,
+       139.708681
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 11.4,
+     "elev_end_m": 11.6,
+     "grade": 0.0056,
+     "coords": [
+      [
+       35.715642,
+       139.708681
+      ],
+      [
+       35.715653,
+       139.708349
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 11.6,
+     "elev_end_m": 11.8,
+     "grade": 0.0067,
+     "coords": [
+      [
+       35.715653,
+       139.708349
+      ],
+      [
+       35.715665,
+       139.708017
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 11.8,
+     "elev_end_m": 12.0,
+     "grade": 0.0056,
+     "coords": [
+      [
+       35.715665,
+       139.708017
+      ],
+      [
+       35.715677,
+       139.707686
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.0,
+     "elev_end_m": 12.1,
+     "grade": 0.0044,
+     "coords": [
+      [
+       35.715677,
+       139.707686
+      ],
+      [
+       35.715688,
+       139.707354
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.1,
+     "elev_end_m": 12.1,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.715688,
+       139.707354
+      ],
+      [
+       35.7157,
+       139.707022
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 26.0,
+     "elev_start_m": 12.1,
+     "elev_end_m": 12.0,
+     "grade": -0.0013,
+     "coords": [
+      [
+       35.7157,
+       139.707022
+      ],
+      [
+       35.715674,
+       139.706735
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.0,
+     "elev_end_m": 12.0,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.715674,
+       139.706735
+      ],
+      [
+       35.715745,
+       139.706415
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.0,
+     "elev_end_m": 12.2,
+     "grade": 0.0044,
+     "coords": [
+      [
+       35.715745,
+       139.706415
+      ],
+      [
+       35.715822,
+       139.706096
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.2,
+     "elev_end_m": 12.3,
+     "grade": 0.0044,
+     "coords": [
+      [
+       35.715822,
+       139.706096
+      ],
+      [
+       35.715902,
+       139.705779
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 21.4,
+     "elev_start_m": 12.3,
+     "elev_end_m": 12.4,
+     "grade": 0.0062,
+     "coords": [
+      [
+       35.715902,
+       139.705779
+      ],
+      [
+       35.715782,
+       139.705594
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 27.6,
+     "elev_start_m": 12.4,
+     "elev_end_m": 12.6,
+     "grade": 0.0048,
+     "coords": [
+      [
+       35.715782,
+       139.705594
+      ],
+      [
+       35.715855,
+       139.705301
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.1,
+     "elev_start_m": 12.6,
+     "elev_end_m": 12.7,
+     "grade": 0.0034,
+     "coords": [
+      [
+       35.715855,
+       139.705301
+      ],
+      [
+       35.715955,
+       139.705003
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.7,
+     "elev_end_m": 12.7,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.715955,
+       139.705003
+      ],
+      [
+       35.716027,
+       139.704683
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.7,
+     "elev_end_m": 12.7,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.716027,
+       139.704683
+      ],
+      [
+       35.7161,
+       139.704363
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.7,
+     "elev_end_m": 12.7,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.7161,
+       139.704363
+      ],
+      [
+       35.716161,
+       139.70404
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.7,
+     "elev_end_m": 12.6,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.716161,
+       139.70404
+      ],
+      [
+       35.716196,
+       139.703711
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.6,
+     "elev_end_m": 12.6,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.716196,
+       139.703711
+      ],
+      [
+       35.716202,
+       139.703379
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 22.4,
+     "elev_start_m": 12.6,
+     "elev_end_m": 12.5,
+     "grade": -0.0045,
+     "coords": [
+      [
+       35.716202,
+       139.703379
+      ],
+      [
+       35.716022,
+       139.703268
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.5,
+     "elev_end_m": 12.4,
+     "grade": -0.0033,
+     "coords": [
+      [
+       35.716022,
+       139.703268
+      ],
+      [
+       35.715753,
+       139.703282
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.4,
+     "elev_end_m": 12.4,
+     "grade": -0.0022,
+     "coords": [
+      [
+       35.715753,
+       139.703282
+      ],
+      [
+       35.715483,
+       139.703297
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 25.5,
+     "elev_start_m": 12.4,
+     "elev_end_m": 12.4,
+     "grade": 0.0026,
+     "coords": [
+      [
+       35.715483,
+       139.703297
+      ],
+      [
+       35.715281,
+       139.703164
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 20.0,
+     "elev_start_m": 12.4,
+     "elev_end_m": 12.5,
+     "grade": 0.0033,
+     "coords": [
+      [
+       35.715281,
+       139.703164
+      ],
+      [
+       35.715157,
+       139.703004
+      ]
+     ],
+     "suspect": false
+    }
+   ],
+   "kind": "housing",
+   "sample_rent_yen": 69000,
+   "display_walk_min": 32
+  },
+  {
+   "route_id": "ushigome-kagurazaka__housing-c",
+   "from": "牛込神楽坂駅",
+   "to": "サンプル物件C（神楽坂・中腹）",
+   "distance_m": 1027,
+   "elev_gain_m": 11.4,
+   "elev_loss_m": -21.8,
+   "segments": [
+    {
+     "distance_m": 22.9,
+     "elev_start_m": 23.8,
+     "elev_end_m": 23.0,
+     "grade": -0.0313,
+     "coords": [
+      [
+       35.703731,
+       139.735913
+      ],
+      [
+       35.70356,
+       139.736054
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 23.0,
+     "elev_end_m": 21.6,
+     "grade": -0.0478,
+     "coords": [
+      [
+       35.70356,
+       139.736054
+      ],
+      [
+       35.703398,
+       139.736319
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 21.6,
+     "elev_end_m": 20.2,
+     "grade": -0.0456,
+     "coords": [
+      [
+       35.703398,
+       139.736319
+      ],
+      [
+       35.703237,
+       139.736586
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 20.2,
+     "elev_end_m": 19.1,
+     "grade": -0.0367,
+     "coords": [
+      [
+       35.703237,
+       139.736586
+      ],
+      [
+       35.703073,
+       139.73685
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 19.1,
+     "elev_end_m": 18.3,
+     "grade": -0.0289,
+     "coords": [
+      [
+       35.703073,
+       139.73685
+      ],
+      [
+       35.702907,
+       139.737111
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 18.3,
+     "elev_end_m": 17.4,
+     "grade": -0.0278,
+     "coords": [
+      [
+       35.702907,
+       139.737111
+      ],
+      [
+       35.70274,
+       139.737372
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 17.4,
+     "elev_end_m": 16.5,
+     "grade": -0.0322,
+     "coords": [
+      [
+       35.70274,
+       139.737372
+      ],
+      [
+       35.702578,
+       139.737638
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 16.5,
+     "elev_end_m": 15.3,
+     "grade": -0.0389,
+     "coords": [
+      [
+       35.702578,
+       139.737638
+      ],
+      [
+       35.702429,
+       139.737915
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.4,
+     "elev_start_m": 15.3,
+     "elev_end_m": 14.6,
+     "grade": -0.0258,
+     "coords": [
+      [
+       35.702429,
+       139.737915
+      ],
+      [
+       35.70232,
+       139.738199
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.8,
+     "elev_start_m": 14.6,
+     "elev_end_m": 14.3,
+     "grade": -0.0104,
+     "coords": [
+      [
+       35.70232,
+       139.738199
+      ],
+      [
+       35.702144,
+       139.738433
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 14.3,
+     "elev_end_m": 14.8,
+     "grade": 0.0178,
+     "coords": [
+      [
+       35.702144,
+       139.738433
+      ],
+      [
+       35.701995,
+       139.738711
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 14.8,
+     "elev_end_m": 15.5,
+     "grade": 0.0245,
+     "coords": [
+      [
+       35.701995,
+       139.738711
+      ],
+      [
+       35.701879,
+       139.73901
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 15.5,
+     "elev_end_m": 16.4,
+     "grade": 0.0289,
+     "coords": [
+      [
+       35.701879,
+       139.73901
+      ],
+      [
+       35.701775,
+       139.739317
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 16.4,
+     "elev_end_m": 17.2,
+     "grade": 0.0256,
+     "coords": [
+      [
+       35.701775,
+       139.739317
+      ],
+      [
+       35.701669,
+       139.739622
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 17.2,
+     "elev_end_m": 17.8,
+     "grade": 0.0211,
+     "coords": [
+      [
+       35.701669,
+       139.739622
+      ],
+      [
+       35.701551,
+       139.739921
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 17.8,
+     "elev_end_m": 18.3,
+     "grade": 0.0156,
+     "coords": [
+      [
+       35.701551,
+       139.739921
+      ],
+      [
+       35.701434,
+       139.74022
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 18.3,
+     "elev_end_m": 18.2,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.701434,
+       139.74022
+      ],
+      [
+       35.701318,
+       139.74052
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 18.2,
+     "elev_end_m": 17.3,
+     "grade": -0.0322,
+     "coords": [
+      [
+       35.701318,
+       139.74052
+      ],
+      [
+       35.701203,
+       139.740821
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 17.3,
+     "elev_end_m": 15.3,
+     "grade": -0.0667,
+     "coords": [
+      [
+       35.701203,
+       139.740821
+      ],
+      [
+       35.701089,
+       139.741122
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 15.3,
+     "elev_end_m": 12.5,
+     "grade": -0.0911,
+     "coords": [
+      [
+       35.701089,
+       139.741122
+      ],
+      [
+       35.700972,
+       139.741421
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.5,
+     "elev_end_m": 9.9,
+     "grade": -0.0867,
+     "coords": [
+      [
+       35.700972,
+       139.741421
+      ],
+      [
+       35.700852,
+       139.741718
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.9,
+     "elev_end_m": 8.0,
+     "grade": -0.0656,
+     "coords": [
+      [
+       35.700852,
+       139.741718
+      ],
+      [
+       35.700734,
+       139.742018
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 8.0,
+     "elev_end_m": 6.7,
+     "grade": -0.0422,
+     "coords": [
+      [
+       35.700734,
+       139.742018
+      ],
+      [
+       35.700617,
+       139.742317
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.9,
+     "elev_start_m": 6.7,
+     "elev_end_m": 6.4,
+     "grade": -0.0115,
+     "coords": [
+      [
+       35.700617,
+       139.742317
+      ],
+      [
+       35.700518,
+       139.742612
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.5,
+     "elev_start_m": 6.4,
+     "elev_end_m": 7.2,
+     "grade": 0.0283,
+     "coords": [
+      [
+       35.700518,
+       139.742612
+      ],
+      [
+       35.700425,
+       139.742918
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 7.2,
+     "elev_end_m": 6.9,
+     "grade": -0.0089,
+     "coords": [
+      [
+       35.700425,
+       139.742918
+      ],
+      [
+       35.700292,
+       139.743207
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 6.9,
+     "elev_end_m": 8.9,
+     "grade": 0.0656,
+     "coords": [
+      [
+       35.700292,
+       139.743207
+      ],
+      [
+       35.700159,
+       139.743496
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 8.9,
+     "elev_end_m": 9.8,
+     "grade": 0.0289,
+     "coords": [
+      [
+       35.700159,
+       139.743496
+      ],
+      [
+       35.700026,
+       139.743785
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.8,
+     "elev_end_m": 12.1,
+     "grade": 0.0789,
+     "coords": [
+      [
+       35.700026,
+       139.743785
+      ],
+      [
+       35.699895,
+       139.744076
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.7,
+     "elev_start_m": 12.1,
+     "elev_end_m": 12.2,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.699895,
+       139.744076
+      ],
+      [
+       35.699717,
+       139.744321
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.2,
+     "elev_end_m": 12.7,
+     "grade": 0.0189,
+     "coords": [
+      [
+       35.699717,
+       139.744321
+      ],
+      [
+       35.699543,
+       139.744574
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.7,
+     "elev_end_m": 13.2,
+     "grade": 0.0167,
+     "coords": [
+      [
+       35.699543,
+       139.744574
+      ],
+      [
+       35.69938,
+       139.744839
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 24.8,
+     "elev_start_m": 13.2,
+     "elev_end_m": 13.5,
+     "grade": 0.0121,
+     "coords": [
+      [
+       35.69938,
+       139.744839
+      ],
+      [
+       35.699417,
+       139.74511
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 26.0,
+     "elev_start_m": 13.5,
+     "elev_end_m": 13.5,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.699417,
+       139.74511
+      ],
+      [
+       35.699612,
+       139.745269
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 24.4,
+     "elev_start_m": 13.5,
+     "elev_end_m": 13.5,
+     "grade": -0.0027,
+     "coords": [
+      [
+       35.699612,
+       139.745269
+      ],
+      [
+       35.699814,
+       139.745372
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 3.6,
+     "elev_start_m": 13.5,
+     "elev_end_m": 13.4,
+     "grade": -0.0186,
+     "coords": [
+      [
+       35.699814,
+       139.745372
+      ],
+      [
+       35.699816,
+       139.745412
+      ]
+     ],
+     "suspect": false
+    }
+   ],
+   "kind": "housing",
+   "sample_rent_yen": 79000,
+   "display_walk_min": 13
+  },
+  {
+   "route_id": "ushigome-kagurazaka__housing-d",
+   "from": "牛込神楽坂駅",
+   "to": "サンプル物件D（神楽坂・坂の下）",
+   "distance_m": 846,
+   "elev_gain_m": 0.5,
+   "elev_loss_m": -18.7,
+   "segments": [
+    {
+     "distance_m": 22.9,
+     "elev_start_m": 23.8,
+     "elev_end_m": 23.0,
+     "grade": -0.0313,
+     "coords": [
+      [
+       35.703731,
+       139.735913
+      ],
+      [
+       35.70356,
+       139.736054
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 23.0,
+     "elev_end_m": 21.6,
+     "grade": -0.0478,
+     "coords": [
+      [
+       35.70356,
+       139.736054
+      ],
+      [
+       35.703398,
+       139.736319
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 21.6,
+     "elev_end_m": 20.2,
+     "grade": -0.0456,
+     "coords": [
+      [
+       35.703398,
+       139.736319
+      ],
+      [
+       35.703237,
+       139.736586
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 20.2,
+     "elev_end_m": 19.1,
+     "grade": -0.0367,
+     "coords": [
+      [
+       35.703237,
+       139.736586
+      ],
+      [
+       35.703073,
+       139.73685
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 19.1,
+     "elev_end_m": 18.3,
+     "grade": -0.0289,
+     "coords": [
+      [
+       35.703073,
+       139.73685
+      ],
+      [
+       35.702907,
+       139.737111
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 18.3,
+     "elev_end_m": 17.4,
+     "grade": -0.0278,
+     "coords": [
+      [
+       35.702907,
+       139.737111
+      ],
+      [
+       35.70274,
+       139.737372
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 17.4,
+     "elev_end_m": 16.5,
+     "grade": -0.0322,
+     "coords": [
+      [
+       35.70274,
+       139.737372
+      ],
+      [
+       35.702578,
+       139.737638
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 16.5,
+     "elev_end_m": 15.3,
+     "grade": -0.04,
+     "coords": [
+      [
+       35.702578,
+       139.737638
+      ],
+      [
+       35.702429,
+       139.737915
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.0,
+     "elev_start_m": 15.3,
+     "elev_end_m": 13.9,
+     "grade": -0.0489,
+     "coords": [
+      [
+       35.702429,
+       139.737915
+      ],
+      [
+       35.702328,
+       139.738199
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 13.9,
+     "elev_end_m": 12.6,
+     "grade": -0.0422,
+     "coords": [
+      [
+       35.702328,
+       139.738199
+      ],
+      [
+       35.702535,
+       139.738413
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.6,
+     "elev_end_m": 11.6,
+     "grade": -0.0333,
+     "coords": [
+      [
+       35.702535,
+       139.738413
+      ],
+      [
+       35.702739,
+       139.73863
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 11.6,
+     "elev_end_m": 11.1,
+     "grade": -0.0189,
+     "coords": [
+      [
+       35.702739,
+       139.73863
+      ],
+      [
+       35.702946,
+       139.738843
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 11.1,
+     "elev_end_m": 10.6,
+     "grade": -0.0156,
+     "coords": [
+      [
+       35.702946,
+       139.738843
+      ],
+      [
+       35.703153,
+       139.739056
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.2,
+     "elev_start_m": 10.6,
+     "elev_end_m": 10.1,
+     "grade": -0.016,
+     "coords": [
+      [
+       35.703153,
+       139.739056
+      ],
+      [
+       35.703344,
+       139.739278
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 10.1,
+     "elev_end_m": 9.6,
+     "grade": -0.0167,
+     "coords": [
+      [
+       35.703344,
+       139.739278
+      ],
+      [
+       35.70338,
+       139.739607
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.6,
+     "elev_end_m": 9.2,
+     "grade": -0.0144,
+     "coords": [
+      [
+       35.70338,
+       139.739607
+      ],
+      [
+       35.703417,
+       139.739936
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.2,
+     "elev_end_m": 8.9,
+     "grade": -0.01,
+     "coords": [
+      [
+       35.703417,
+       139.739936
+      ],
+      [
+       35.703459,
+       139.740264
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 8.9,
+     "elev_end_m": 8.5,
+     "grade": -0.0122,
+     "coords": [
+      [
+       35.703459,
+       139.740264
+      ],
+      [
+       35.703504,
+       139.740592
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 8.5,
+     "elev_end_m": 8.3,
+     "grade": -0.0078,
+     "coords": [
+      [
+       35.703504,
+       139.740592
+      ],
+      [
+       35.703553,
+       139.740918
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 8.3,
+     "elev_end_m": 8.0,
+     "grade": -0.01,
+     "coords": [
+      [
+       35.703553,
+       139.740918
+      ],
+      [
+       35.703684,
+       139.741207
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 8.0,
+     "elev_end_m": 7.4,
+     "grade": -0.0212,
+     "coords": [
+      [
+       35.703684,
+       139.741207
+      ],
+      [
+       35.70382,
+       139.741493
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 7.4,
+     "elev_end_m": 6.4,
+     "grade": -0.0322,
+     "coords": [
+      [
+       35.70382,
+       139.741493
+      ],
+      [
+       35.703975,
+       139.741765
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 6.4,
+     "elev_end_m": 5.7,
+     "grade": -0.0233,
+     "coords": [
+      [
+       35.703975,
+       139.741765
+      ],
+      [
+       35.704134,
+       139.742033
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.7,
+     "elev_end_m": 5.5,
+     "grade": -0.0056,
+     "coords": [
+      [
+       35.704134,
+       139.742033
+      ],
+      [
+       35.704294,
+       139.742301
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.5,
+     "elev_end_m": 5.6,
+     "grade": 0.0022,
+     "coords": [
+      [
+       35.704294,
+       139.742301
+      ],
+      [
+       35.704458,
+       139.742564
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.6,
+     "elev_end_m": 5.4,
+     "grade": -0.0067,
+     "coords": [
+      [
+       35.704458,
+       139.742564
+      ],
+      [
+       35.704619,
+       139.742831
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 24.0,
+     "elev_start_m": 5.4,
+     "elev_end_m": 5.2,
+     "grade": -0.007,
+     "coords": [
+      [
+       35.704619,
+       139.742831
+      ],
+      [
+       35.704834,
+       139.74284
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 15.6,
+     "elev_start_m": 5.2,
+     "elev_end_m": 5.3,
+     "grade": 0.0021,
+     "coords": [
+      [
+       35.704834,
+       139.74284
+      ],
+      [
+       35.704894,
+       139.742683
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 26.5,
+     "elev_start_m": 5.3,
+     "elev_end_m": 5.5,
+     "grade": 0.0076,
+     "coords": [
+      [
+       35.704894,
+       139.742683
+      ],
+      [
+       35.704856,
+       139.742394
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 9.7,
+     "elev_start_m": 5.5,
+     "elev_end_m": 5.6,
+     "grade": 0.0137,
+     "coords": [
+      [
+       35.704856,
+       139.742394
+      ],
+      [
+       35.704941,
+       139.742368
+      ]
+     ],
+     "suspect": false
+    }
+   ],
+   "kind": "housing",
+   "sample_rent_yen": 75000,
+   "display_walk_min": 11
+  },
+  {
+   "route_id": "kagurazaka__housing-c",
+   "from": "神楽坂駅",
+   "to": "サンプル物件C（神楽坂・中腹）",
+   "distance_m": 1127,
+   "elev_gain_m": 11.8,
+   "elev_loss_m": -23.0,
+   "segments": [
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 24.6,
+     "elev_end_m": 24.9,
+     "grade": 0.0083,
+     "coords": [
+      [
+       35.704169,
+       139.735406
+      ],
+      [
+       35.703917,
+       139.735289
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 20.0,
+     "elev_start_m": 24.9,
+     "elev_end_m": 25.2,
+     "grade": 0.0133,
+     "coords": [
+      [
+       35.703917,
+       139.735289
+      ],
+      [
+       35.703744,
+       139.735351
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.6,
+     "elev_start_m": 25.2,
+     "elev_end_m": 24.6,
+     "grade": -0.0191,
+     "coords": [
+      [
+       35.703744,
+       139.735351
+      ],
+      [
+       35.703697,
+       139.735674
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.6,
+     "elev_start_m": 24.6,
+     "elev_end_m": 23.5,
+     "grade": -0.0383,
+     "coords": [
+      [
+       35.703697,
+       139.735674
+      ],
+      [
+       35.703605,
+       139.735982
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 23.5,
+     "elev_end_m": 22.0,
+     "grade": -0.0478,
+     "coords": [
+      [
+       35.703605,
+       139.735982
+      ],
+      [
+       35.703442,
+       139.736246
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 22.0,
+     "elev_end_m": 20.6,
+     "grade": -0.0478,
+     "coords": [
+      [
+       35.703442,
+       139.736246
+      ],
+      [
+       35.703282,
+       139.736513
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 20.6,
+     "elev_end_m": 19.4,
+     "grade": -0.0389,
+     "coords": [
+      [
+       35.703282,
+       139.736513
+      ],
+      [
+       35.703118,
+       139.736778
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 19.4,
+     "elev_end_m": 18.5,
+     "grade": -0.0311,
+     "coords": [
+      [
+       35.703118,
+       139.736778
+      ],
+      [
+       35.702953,
+       139.73704
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 18.5,
+     "elev_end_m": 17.7,
+     "grade": -0.0278,
+     "coords": [
+      [
+       35.702953,
+       139.73704
+      ],
+      [
+       35.702785,
+       139.737301
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 17.7,
+     "elev_end_m": 16.7,
+     "grade": -0.0311,
+     "coords": [
+      [
+       35.702785,
+       139.737301
+      ],
+      [
+       35.70262,
+       139.737563
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 16.7,
+     "elev_end_m": 15.7,
+     "grade": -0.0356,
+     "coords": [
+      [
+       35.70262,
+       139.737563
+      ],
+      [
+       35.70247,
+       139.737839
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 15.7,
+     "elev_end_m": 14.8,
+     "grade": -0.0289,
+     "coords": [
+      [
+       35.70247,
+       139.737839
+      ],
+      [
+       35.702323,
+       139.738118
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 26.6,
+     "elev_start_m": 14.8,
+     "elev_end_m": 14.4,
+     "grade": -0.0163,
+     "coords": [
+      [
+       35.702323,
+       139.738118
+      ],
+      [
+       35.702184,
+       139.738357
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 14.4,
+     "elev_end_m": 14.6,
+     "grade": 0.0089,
+     "coords": [
+      [
+       35.702184,
+       139.738357
+      ],
+      [
+       35.702036,
+       139.738635
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 14.6,
+     "elev_end_m": 15.3,
+     "grade": 0.0234,
+     "coords": [
+      [
+       35.702036,
+       139.738635
+      ],
+      [
+       35.701907,
+       139.738926
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 15.3,
+     "elev_end_m": 16.2,
+     "grade": 0.0289,
+     "coords": [
+      [
+       35.701907,
+       139.738926
+      ],
+      [
+       35.701804,
+       139.739233
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 16.2,
+     "elev_end_m": 17.0,
+     "grade": 0.0267,
+     "coords": [
+      [
+       35.701804,
+       139.739233
+      ],
+      [
+       35.701699,
+       139.739539
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 17.0,
+     "elev_end_m": 17.7,
+     "grade": 0.0233,
+     "coords": [
+      [
+       35.701699,
+       139.739539
+      ],
+      [
+       35.701583,
+       139.739839
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 17.7,
+     "elev_end_m": 18.2,
+     "grade": 0.0167,
+     "coords": [
+      [
+       35.701583,
+       139.739839
+      ],
+      [
+       35.701466,
+       139.740138
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 18.2,
+     "elev_end_m": 18.3,
+     "grade": 0.0044,
+     "coords": [
+      [
+       35.701466,
+       139.740138
+      ],
+      [
+       35.70135,
+       139.740438
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 18.3,
+     "elev_end_m": 17.7,
+     "grade": -0.0222,
+     "coords": [
+      [
+       35.70135,
+       139.740438
+      ],
+      [
+       35.701234,
+       139.740738
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 17.7,
+     "elev_end_m": 16.0,
+     "grade": -0.0556,
+     "coords": [
+      [
+       35.701234,
+       139.740738
+      ],
+      [
+       35.701119,
+       139.741039
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 16.0,
+     "elev_end_m": 13.4,
+     "grade": -0.0856,
+     "coords": [
+      [
+       35.701119,
+       139.741039
+      ],
+      [
+       35.701005,
+       139.74134
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 13.4,
+     "elev_end_m": 10.7,
+     "grade": -0.0922,
+     "coords": [
+      [
+       35.701005,
+       139.74134
+      ],
+      [
+       35.700884,
+       139.741636
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 10.7,
+     "elev_end_m": 8.5,
+     "grade": -0.0733,
+     "coords": [
+      [
+       35.700884,
+       139.741636
+      ],
+      [
+       35.700767,
+       139.741936
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 8.5,
+     "elev_end_m": 7.0,
+     "grade": -0.0478,
+     "coords": [
+      [
+       35.700767,
+       139.741936
+      ],
+      [
+       35.700649,
+       139.742235
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 7.0,
+     "elev_end_m": 6.3,
+     "grade": -0.0244,
+     "coords": [
+      [
+       35.700649,
+       139.742235
+      ],
+      [
+       35.700529,
+       139.742532
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.6,
+     "elev_start_m": 6.3,
+     "elev_end_m": 6.8,
+     "grade": 0.0187,
+     "coords": [
+      [
+       35.700529,
+       139.742532
+      ],
+      [
+       35.700456,
+       139.742835
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 6.8,
+     "elev_end_m": 7.8,
+     "grade": 0.0323,
+     "coords": [
+      [
+       35.700456,
+       139.742835
+      ],
+      [
+       35.700329,
+       139.743128
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 7.8,
+     "elev_end_m": 7.7,
+     "grade": -0.0033,
+     "coords": [
+      [
+       35.700329,
+       139.743128
+      ],
+      [
+       35.700196,
+       139.743417
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 7.7,
+     "elev_end_m": 8.8,
+     "grade": 0.0378,
+     "coords": [
+      [
+       35.700196,
+       139.743417
+      ],
+      [
+       35.700062,
+       139.743706
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 8.8,
+     "elev_end_m": 9.8,
+     "grade": 0.0333,
+     "coords": [
+      [
+       35.700062,
+       139.743706
+      ],
+      [
+       35.699931,
+       139.743996
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.5,
+     "elev_start_m": 9.8,
+     "elev_end_m": 12.1,
+     "grade": 0.0779,
+     "coords": [
+      [
+       35.699931,
+       139.743996
+      ],
+      [
+       35.699767,
+       139.744253
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.1,
+     "elev_end_m": 12.6,
+     "grade": 0.0144,
+     "coords": [
+      [
+       35.699767,
+       139.744253
+      ],
+      [
+       35.699588,
+       139.744502
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.6,
+     "elev_end_m": 13.1,
+     "grade": 0.0167,
+     "coords": [
+      [
+       35.699588,
+       139.744502
+      ],
+      [
+       35.699425,
+       139.744767
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 25.1,
+     "elev_start_m": 13.1,
+     "elev_end_m": 13.4,
+     "grade": 0.0146,
+     "coords": [
+      [
+       35.699425,
+       139.744767
+      ],
+      [
+       35.699372,
+       139.745037
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.2,
+     "elev_start_m": 13.4,
+     "elev_end_m": 13.5,
+     "grade": 0.0023,
+     "coords": [
+      [
+       35.699372,
+       139.745037
+      ],
+      [
+       35.699539,
+       139.745287
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 27.6,
+     "elev_start_m": 13.5,
+     "elev_end_m": 13.5,
+     "grade": -0.0012,
+     "coords": [
+      [
+       35.699539,
+       139.745287
+      ],
+      [
+       35.699788,
+       139.745295
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 11.0,
+     "elev_start_m": 13.5,
+     "elev_end_m": 13.4,
+     "grade": -0.0061,
+     "coords": [
+      [
+       35.699788,
+       139.745295
+      ],
+      [
+       35.699816,
+       139.745412
+      ]
+     ],
+     "suspect": false
+    }
+   ],
+   "kind": "housing",
+   "sample_rent_yen": 79000,
+   "display_walk_min": 14
+  },
+  {
+   "route_id": "kagurazaka__housing-d",
+   "from": "神楽坂駅",
+   "to": "サンプル物件D（神楽坂・坂の下）",
+   "distance_m": 827,
+   "elev_gain_m": 0.6,
+   "elev_loss_m": -19.1,
+   "segments": [
+    {
+     "distance_m": 19.3,
+     "elev_start_m": 23.8,
+     "elev_end_m": 24.1,
+     "grade": 0.0164,
+     "coords": [
+      [
+       35.704169,
+       139.735406
+      ],
+      [
+       35.704231,
+       139.735606
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.7,
+     "elev_start_m": 24.1,
+     "elev_end_m": 24.0,
+     "grade": -0.0034,
+     "coords": [
+      [
+       35.704231,
+       139.735606
+      ],
+      [
+       35.704137,
+       139.735914
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.7,
+     "elev_start_m": 24.0,
+     "elev_end_m": 23.6,
+     "grade": -0.0112,
+     "coords": [
+      [
+       35.704137,
+       139.735914
+      ],
+      [
+       35.704032,
+       139.736217
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 23.6,
+     "elev_end_m": 22.6,
+     "grade": -0.0334,
+     "coords": [
+      [
+       35.704032,
+       139.736217
+      ],
+      [
+       35.703891,
+       139.7365
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 21.6,
+     "elev_start_m": 22.6,
+     "elev_end_m": 21.3,
+     "grade": -0.0616,
+     "coords": [
+      [
+       35.703891,
+       139.7365
+      ],
+      [
+       35.703947,
+       139.73673
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 21.3,
+     "elev_end_m": 20.2,
+     "grade": -0.0356,
+     "coords": [
+      [
+       35.703947,
+       139.73673
+      ],
+      [
+       35.703823,
+       139.737025
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 20.2,
+     "elev_end_m": 19.2,
+     "grade": -0.0344,
+     "coords": [
+      [
+       35.703823,
+       139.737025
+      ],
+      [
+       35.703699,
+       139.73732
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 19.2,
+     "elev_end_m": 18.1,
+     "grade": -0.0367,
+     "coords": [
+      [
+       35.703699,
+       139.73732
+      ],
+      [
+       35.703576,
+       139.737616
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 18.1,
+     "elev_end_m": 15.9,
+     "grade": -0.0733,
+     "coords": [
+      [
+       35.703576,
+       139.737616
+      ],
+      [
+       35.703455,
+       139.737913
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.8,
+     "elev_start_m": 15.9,
+     "elev_end_m": 13.6,
+     "grade": -0.0782,
+     "coords": [
+      [
+       35.703455,
+       139.737913
+      ],
+      [
+       35.70331,
+       139.738191
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 27.5,
+     "elev_start_m": 13.6,
+     "elev_end_m": 11.7,
+     "grade": -0.0667,
+     "coords": [
+      [
+       35.70331,
+       139.738191
+      ],
+      [
+       35.703199,
+       139.738463
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 11.7,
+     "elev_end_m": 11.0,
+     "grade": -0.0244,
+     "coords": [
+      [
+       35.703199,
+       139.738463
+      ],
+      [
+       35.703251,
+       139.738789
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 11.0,
+     "elev_end_m": 10.4,
+     "grade": -0.0189,
+     "coords": [
+      [
+       35.703251,
+       139.738789
+      ],
+      [
+       35.703306,
+       139.739115
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.1,
+     "elev_start_m": 10.4,
+     "elev_end_m": 9.9,
+     "grade": -0.0178,
+     "coords": [
+      [
+       35.703306,
+       139.739115
+      ],
+      [
+       35.703358,
+       139.739419
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.9,
+     "elev_end_m": 9.4,
+     "grade": -0.0178,
+     "coords": [
+      [
+       35.703358,
+       139.739419
+      ],
+      [
+       35.703395,
+       139.739748
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.4,
+     "elev_end_m": 9.0,
+     "grade": -0.0122,
+     "coords": [
+      [
+       35.703395,
+       139.739748
+      ],
+      [
+       35.703433,
+       139.740077
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 9.0,
+     "elev_end_m": 8.7,
+     "grade": -0.01,
+     "coords": [
+      [
+       35.703433,
+       139.740077
+      ],
+      [
+       35.703478,
+       139.740404
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 8.7,
+     "elev_end_m": 8.5,
+     "grade": -0.0089,
+     "coords": [
+      [
+       35.703478,
+       139.740404
+      ],
+      [
+       35.703523,
+       139.740732
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.6,
+     "elev_start_m": 8.5,
+     "elev_end_m": 8.2,
+     "grade": -0.0079,
+     "coords": [
+      [
+       35.703523,
+       139.740732
+      ],
+      [
+       35.703606,
+       139.741044
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 8.2,
+     "elev_end_m": 7.7,
+     "grade": -0.0167,
+     "coords": [
+      [
+       35.703606,
+       139.741044
+      ],
+      [
+       35.703736,
+       139.741334
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 7.7,
+     "elev_end_m": 7.0,
+     "grade": -0.0256,
+     "coords": [
+      [
+       35.703736,
+       139.741334
+      ],
+      [
+       35.703886,
+       139.74161
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 7.0,
+     "elev_end_m": 6.1,
+     "grade": -0.0289,
+     "coords": [
+      [
+       35.703886,
+       139.74161
+      ],
+      [
+       35.704042,
+       139.741881
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 6.1,
+     "elev_end_m": 5.7,
+     "grade": -0.0144,
+     "coords": [
+      [
+       35.704042,
+       139.741881
+      ],
+      [
+       35.704201,
+       139.74215
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.7,
+     "elev_end_m": 5.6,
+     "grade": -0.0022,
+     "coords": [
+      [
+       35.704201,
+       139.74215
+      ],
+      [
+       35.704364,
+       139.742414
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.6,
+     "elev_end_m": 5.5,
+     "grade": -0.0044,
+     "coords": [
+      [
+       35.704364,
+       139.742414
+      ],
+      [
+       35.704527,
+       139.742679
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.6,
+     "elev_start_m": 5.5,
+     "elev_end_m": 5.2,
+     "grade": -0.0093,
+     "coords": [
+      [
+       35.704527,
+       139.742679
+      ],
+      [
+       35.704697,
+       139.742917
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.5,
+     "elev_start_m": 5.2,
+     "elev_end_m": 5.0,
+     "grade": -0.0056,
+     "coords": [
+      [
+       35.704697,
+       139.742917
+      ],
+      [
+       35.704947,
+       139.742805
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 25.2,
+     "elev_start_m": 5.0,
+     "elev_end_m": 5.2,
+     "grade": 0.0066,
+     "coords": [
+      [
+       35.704947,
+       139.742805
+      ],
+      [
+       35.70486,
+       139.742547
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 18.5,
+     "elev_start_m": 5.2,
+     "elev_end_m": 5.3,
+     "grade": 0.0081,
+     "coords": [
+      [
+       35.70486,
+       139.742547
+      ],
+      [
+       35.704941,
+       139.742368
+      ]
+     ],
+     "suspect": false
+    }
+   ],
+   "kind": "housing",
+   "sample_rent_yen": 75000,
+   "display_walk_min": 10
+  },
+  {
+   "route_id": "azabu-juban__housing-e",
+   "from": "麻布十番駅",
+   "to": "サンプル物件E（南麻布・中腹）",
+   "distance_m": 1139,
+   "elev_gain_m": 24.0,
+   "elev_loss_m": -7.8,
+   "segments": [
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.9,
+     "elev_end_m": 5.9,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.656355,
+       139.736608
+      ],
+      [
+       35.656422,
+       139.736286
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 22.2,
+     "elev_start_m": 5.9,
+     "elev_end_m": 5.9,
+     "grade": -0.003,
+     "coords": [
+      [
+       35.656422,
+       139.736286
+      ],
+      [
+       35.656285,
+       139.736107
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.1,
+     "elev_start_m": 5.9,
+     "elev_end_m": 5.7,
+     "grade": -0.0059,
+     "coords": [
+      [
+       35.656285,
+       139.736107
+      ],
+      [
+       35.656044,
+       139.736017
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.9,
+     "elev_start_m": 5.7,
+     "elev_end_m": 5.4,
+     "grade": -0.0092,
+     "coords": [
+      [
+       35.656044,
+       139.736017
+      ],
+      [
+       35.655799,
+       139.735913
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 21.7,
+     "elev_start_m": 5.4,
+     "elev_end_m": 5.3,
+     "grade": -0.0046,
+     "coords": [
+      [
+       35.655799,
+       139.735913
+      ],
+      [
+       35.655707,
+       139.735701
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 23.3,
+     "elev_start_m": 5.3,
+     "elev_end_m": 5.3,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.655707,
+       139.735701
+      ],
+      [
+       35.655557,
+       139.735521
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 5.3,
+     "elev_end_m": 6.0,
+     "grade": 0.0212,
+     "coords": [
+      [
+       35.655557,
+       139.735521
+      ],
+      [
+       35.655299,
+       139.735428
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 23.7,
+     "elev_start_m": 6.0,
+     "elev_end_m": 7.0,
+     "grade": 0.0451,
+     "coords": [
+      [
+       35.655299,
+       139.735428
+      ],
+      [
+       35.655271,
+       139.735168
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 22.0,
+     "elev_start_m": 7.0,
+     "elev_end_m": 8.0,
+     "grade": 0.0454,
+     "coords": [
+      [
+       35.655271,
+       139.735168
+      ],
+      [
+       35.655175,
+       139.734956
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.0,
+     "elev_start_m": 8.0,
+     "elev_end_m": 8.4,
+     "grade": 0.0119,
+     "coords": [
+      [
+       35.655175,
+       139.734956
+      ],
+      [
+       35.654929,
+       139.734889
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 8.4,
+     "elev_end_m": 8.1,
+     "grade": -0.0089,
+     "coords": [
+      [
+       35.654929,
+       139.734889
+      ],
+      [
+       35.65466,
+       139.734864
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.8,
+     "elev_start_m": 8.1,
+     "elev_end_m": 7.7,
+     "grade": -0.0123,
+     "coords": [
+      [
+       35.65466,
+       139.734864
+      ],
+      [
+       35.654394,
+       139.734816
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 7.7,
+     "elev_end_m": 7.4,
+     "grade": -0.01,
+     "coords": [
+      [
+       35.654394,
+       139.734816
+      ],
+      [
+       35.654132,
+       139.734741
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.7,
+     "elev_start_m": 7.4,
+     "elev_end_m": 7.3,
+     "grade": -0.0058,
+     "coords": [
+      [
+       35.654132,
+       139.734741
+      ],
+      [
+       35.653881,
+       139.734665
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 7.3,
+     "elev_end_m": 7.1,
+     "grade": -0.0044,
+     "coords": [
+      [
+       35.653881,
+       139.734665
+      ],
+      [
+       35.653618,
+       139.734595
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 7.1,
+     "elev_end_m": 7.1,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.653618,
+       139.734595
+      ],
+      [
+       35.653355,
+       139.73452
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 7.1,
+     "elev_end_m": 7.1,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.653355,
+       139.73452
+      ],
+      [
+       35.653092,
+       139.734446
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 7.1,
+     "elev_end_m": 7.0,
+     "grade": -0.0033,
+     "coords": [
+      [
+       35.653092,
+       139.734446
+      ],
+      [
+       35.65283,
+       139.734374
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 27.7,
+     "elev_start_m": 7.0,
+     "elev_end_m": 7.0,
+     "grade": -0.0012,
+     "coords": [
+      [
+       35.65283,
+       139.734374
+      ],
+      [
+       35.652593,
+       139.734283
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 23.0,
+     "elev_start_m": 7.0,
+     "elev_end_m": 7.2,
+     "grade": 0.0073,
+     "coords": [
+      [
+       35.652593,
+       139.734283
+      ],
+      [
+       35.652491,
+       139.734061
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 7.2,
+     "elev_end_m": 7.9,
+     "grade": 0.0233,
+     "coords": [
+      [
+       35.652491,
+       139.734061
+      ],
+      [
+       35.652474,
+       139.73373
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 7.9,
+     "elev_end_m": 9.0,
+     "grade": 0.0367,
+     "coords": [
+      [
+       35.652474,
+       139.73373
+      ],
+      [
+       35.652457,
+       139.733398
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 9.0,
+     "elev_end_m": 10.5,
+     "grade": 0.0501,
+     "coords": [
+      [
+       35.652457,
+       139.733398
+      ],
+      [
+       35.652404,
+       139.733074
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 10.5,
+     "elev_end_m": 12.3,
+     "grade": 0.06,
+     "coords": [
+      [
+       35.652404,
+       139.733074
+      ],
+      [
+       35.652345,
+       139.73275
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 12.3,
+     "elev_end_m": 14.3,
+     "grade": 0.0678,
+     "coords": [
+      [
+       35.652345,
+       139.73275
+      ],
+      [
+       35.652282,
+       139.732427
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 14.3,
+     "elev_end_m": 16.7,
+     "grade": 0.08,
+     "coords": [
+      [
+       35.652282,
+       139.732427
+      ],
+      [
+       35.652219,
+       139.732104
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 16.7,
+     "elev_end_m": 19.6,
+     "grade": 0.0956,
+     "coords": [
+      [
+       35.652219,
+       139.732104
+      ],
+      [
+       35.652157,
+       139.731781
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 19.6,
+     "elev_end_m": 22.5,
+     "grade": 0.0978,
+     "coords": [
+      [
+       35.652157,
+       139.731781
+      ],
+      [
+       35.65209,
+       139.731459
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 22.5,
+     "elev_end_m": 25.0,
+     "grade": 0.0844,
+     "coords": [
+      [
+       35.65209,
+       139.731459
+      ],
+      [
+       35.652019,
+       139.731139
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 25.0,
+     "elev_end_m": 26.7,
+     "grade": 0.0544,
+     "coords": [
+      [
+       35.652019,
+       139.731139
+      ],
+      [
+       35.651948,
+       139.730819
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 25.8,
+     "elev_start_m": 26.7,
+     "elev_end_m": 27.0,
+     "grade": 0.0116,
+     "coords": [
+      [
+       35.651948,
+       139.730819
+      ],
+      [
+       35.651812,
+       139.730588
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 27.0,
+     "elev_end_m": 26.3,
+     "grade": -0.0222,
+     "coords": [
+      [
+       35.651812,
+       139.730588
+      ],
+      [
+       35.651548,
+       139.730519
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 26.3,
+     "elev_end_m": 25.3,
+     "grade": -0.0322,
+     "coords": [
+      [
+       35.651548,
+       139.730519
+      ],
+      [
+       35.651284,
+       139.73045
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.1,
+     "elev_start_m": 25.3,
+     "elev_end_m": 24.9,
+     "grade": -0.0149,
+     "coords": [
+      [
+       35.651284,
+       139.73045
+      ],
+      [
+       35.651046,
+       139.730585
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 24.9,
+     "elev_end_m": 25.0,
+     "grade": 0.0033,
+     "coords": [
+      [
+       35.651046,
+       139.730585
+      ],
+      [
+       35.650812,
+       139.73075
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 25.0,
+     "elev_end_m": 25.4,
+     "grade": 0.0122,
+     "coords": [
+      [
+       35.650812,
+       139.73075
+      ],
+      [
+       35.650579,
+       139.730916
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 25.4,
+     "elev_end_m": 25.8,
+     "grade": 0.0133,
+     "coords": [
+      [
+       35.650579,
+       139.730916
+      ],
+      [
+       35.650347,
+       139.731087
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 25.8,
+     "elev_end_m": 25.7,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.650347,
+       139.731087
+      ],
+      [
+       35.650115,
+       139.731257
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 20.8,
+     "elev_start_m": 25.7,
+     "elev_end_m": 24.7,
+     "grade": -0.0497,
+     "coords": [
+      [
+       35.650115,
+       139.731257
+      ],
+      [
+       35.649954,
+       139.731141
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 25.9,
+     "elev_start_m": 24.7,
+     "elev_end_m": 23.2,
+     "grade": -0.0591,
+     "coords": [
+      [
+       35.649954,
+       139.731141
+      ],
+      [
+       35.64976,
+       139.730981
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 10.7,
+     "elev_start_m": 23.2,
+     "elev_end_m": 22.1,
+     "grade": -0.0953,
+     "coords": [
+      [
+       35.64976,
+       139.730981
+      ],
+      [
+       35.649738,
+       139.730866
+      ]
+     ],
+     "suspect": false
+    }
+   ],
+   "kind": "housing",
+   "sample_rent_yen": 108000,
+   "display_walk_min": 14
+  },
+  {
+   "route_id": "azabu-juban__housing-f",
+   "from": "麻布十番駅",
+   "to": "サンプル物件F（白金・平坦）",
+   "distance_m": 1316,
+   "elev_gain_m": 4.0,
+   "elev_loss_m": -2.6,
+   "segments": [
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.5,
+     "elev_end_m": 5.2,
+     "grade": -0.0106,
+     "coords": [
+      [
+       35.656355,
+       139.736608
+      ],
+      [
+       35.656288,
+       139.73693
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.7,
+     "elev_start_m": 5.2,
+     "elev_end_m": 4.7,
+     "grade": -0.0174,
+     "coords": [
+      [
+       35.656288,
+       139.73693
+      ],
+      [
+       35.656031,
+       139.73696
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.7,
+     "elev_end_m": 4.5,
+     "grade": -0.0089,
+     "coords": [
+      [
+       35.656031,
+       139.73696
+      ],
+      [
+       35.655762,
+       139.736934
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.5,
+     "elev_end_m": 4.4,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.655762,
+       139.736934
+      ],
+      [
+       35.655493,
+       139.736906
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.4,
+     "elev_end_m": 4.5,
+     "grade": 0.0033,
+     "coords": [
+      [
+       35.655493,
+       139.736906
+      ],
+      [
+       35.655224,
+       139.736881
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.5,
+     "elev_end_m": 4.6,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.655224,
+       139.736881
+      ],
+      [
+       35.654956,
+       139.736843
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.6,
+     "elev_end_m": 4.6,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.654956,
+       139.736843
+      ],
+      [
+       35.654688,
+       139.736806
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.6,
+     "elev_end_m": 4.6,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.654688,
+       139.736806
+      ],
+      [
+       35.65442,
+       139.736768
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.6,
+     "elev_end_m": 4.8,
+     "grade": 0.0044,
+     "coords": [
+      [
+       35.65442,
+       139.736768
+      ],
+      [
+       35.654152,
+       139.73673
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.8,
+     "elev_end_m": 4.9,
+     "grade": 0.0056,
+     "coords": [
+      [
+       35.654152,
+       139.73673
+      ],
+      [
+       35.653884,
+       139.736692
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.9,
+     "elev_end_m": 5.1,
+     "grade": 0.0056,
+     "coords": [
+      [
+       35.653884,
+       139.736692
+      ],
+      [
+       35.653617,
+       139.736646
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.1,
+     "elev_end_m": 5.2,
+     "grade": 0.0033,
+     "coords": [
+      [
+       35.653617,
+       139.736646
+      ],
+      [
+       35.653352,
+       139.736582
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.2,
+     "elev_end_m": 5.3,
+     "grade": 0.0022,
+     "coords": [
+      [
+       35.653352,
+       139.736582
+      ],
+      [
+       35.653088,
+       139.736519
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.3,
+     "elev_end_m": 5.3,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.653088,
+       139.736519
+      ],
+      [
+       35.652823,
+       139.736455
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.3,
+     "elev_start_m": 5.3,
+     "elev_end_m": 5.1,
+     "grade": -0.0059,
+     "coords": [
+      [
+       35.652823,
+       139.736455
+      ],
+      [
+       35.652579,
+       139.736365
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.1,
+     "elev_end_m": 4.9,
+     "grade": -0.0067,
+     "coords": [
+      [
+       35.652579,
+       139.736365
+      ],
+      [
+       35.652309,
+       139.73637
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.9,
+     "elev_end_m": 4.7,
+     "grade": -0.0067,
+     "coords": [
+      [
+       35.652309,
+       139.73637
+      ],
+      [
+       35.65204,
+       139.736386
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.7,
+     "elev_end_m": 4.6,
+     "grade": -0.0033,
+     "coords": [
+      [
+       35.65204,
+       139.736386
+      ],
+      [
+       35.651772,
+       139.736431
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.6,
+     "elev_end_m": 4.5,
+     "grade": -0.0022,
+     "coords": [
+      [
+       35.651772,
+       139.736431
+      ],
+      [
+       35.651509,
+       139.736502
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 4.5,
+     "elev_end_m": 4.6,
+     "grade": 0.0022,
+     "coords": [
+      [
+       35.651509,
+       139.736502
+      ],
+      [
+       35.651243,
+       139.736546
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.6,
+     "elev_end_m": 4.7,
+     "grade": 0.0044,
+     "coords": [
+      [
+       35.651243,
+       139.736546
+      ],
+      [
+       35.650973,
+       139.736566
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.7,
+     "elev_end_m": 4.9,
+     "grade": 0.0056,
+     "coords": [
+      [
+       35.650973,
+       139.736566
+      ],
+      [
+       35.650704,
+       139.736578
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 4.9,
+     "elev_end_m": 5.0,
+     "grade": 0.0033,
+     "coords": [
+      [
+       35.650704,
+       139.736578
+      ],
+      [
+       35.650434,
+       139.736581
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.0,
+     "elev_end_m": 5.2,
+     "grade": 0.0056,
+     "coords": [
+      [
+       35.650434,
+       139.736581
+      ],
+      [
+       35.650164,
+       139.736584
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.2,
+     "elev_end_m": 5.2,
+     "grade": 0.0022,
+     "coords": [
+      [
+       35.650164,
+       139.736584
+      ],
+      [
+       35.649894,
+       139.736586
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.2,
+     "elev_end_m": 5.3,
+     "grade": 0.0022,
+     "coords": [
+      [
+       35.649894,
+       139.736586
+      ],
+      [
+       35.649625,
+       139.736588
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.3,
+     "elev_end_m": 5.3,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.649625,
+       139.736588
+      ],
+      [
+       35.649355,
+       139.736596
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.3,
+     "elev_end_m": 5.3,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.649355,
+       139.736596
+      ],
+      [
+       35.649085,
+       139.736601
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.3,
+     "elev_end_m": 5.3,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.649085,
+       139.736601
+      ],
+      [
+       35.648817,
+       139.73657
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.3,
+     "elev_end_m": 5.3,
+     "grade": 0.0,
+     "coords": [
+      [
+       35.648817,
+       139.73657
+      ],
+      [
+       35.648548,
+       139.736537
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.3,
+     "elev_end_m": 5.3,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.648548,
+       139.736537
+      ],
+      [
+       35.648286,
+       139.736459
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.3,
+     "elev_end_m": 5.4,
+     "grade": 0.0022,
+     "coords": [
+      [
+       35.648286,
+       139.736459
+      ],
+      [
+       35.648023,
+       139.736386
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.4,
+     "elev_end_m": 5.4,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.648023,
+       139.736386
+      ],
+      [
+       35.647759,
+       139.736315
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.4,
+     "elev_end_m": 5.4,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.647759,
+       139.736315
+      ],
+      [
+       35.6475,
+       139.736222
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.8,
+     "elev_start_m": 5.4,
+     "elev_end_m": 5.3,
+     "grade": -0.0011,
+     "coords": [
+      [
+       35.6475,
+       139.736222
+      ],
+      [
+       35.64724,
+       139.736139
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 5.3,
+     "elev_end_m": 5.4,
+     "grade": 0.0011,
+     "coords": [
+      [
+       35.64724,
+       139.736139
+      ],
+      [
+       35.647009,
+       139.73597
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 5.4,
+     "elev_end_m": 6.3,
+     "grade": 0.03,
+     "coords": [
+      [
+       35.647009,
+       139.73597
+      ],
+      [
+       35.646769,
+       139.73582
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.8,
+     "elev_start_m": 6.3,
+     "elev_end_m": 6.5,
+     "grade": 0.0067,
+     "coords": [
+      [
+       35.646769,
+       139.73582
+      ],
+      [
+       35.646508,
+       139.735742
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.9,
+     "elev_start_m": 6.5,
+     "elev_end_m": 6.6,
+     "grade": 0.0045,
+     "coords": [
+      [
+       35.646508,
+       139.735742
+      ],
+      [
+       35.646244,
+       139.735684
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 6.6,
+     "elev_end_m": 6.0,
+     "grade": -0.02,
+     "coords": [
+      [
+       35.646244,
+       139.735684
+      ],
+      [
+       35.64598,
+       139.735616
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 26.8,
+     "elev_start_m": 6.0,
+     "elev_end_m": 6.2,
+     "grade": 0.0075,
+     "coords": [
+      [
+       35.64598,
+       139.735616
+      ],
+      [
+       35.64576,
+       139.735495
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 30.0,
+     "elev_start_m": 6.2,
+     "elev_end_m": 6.4,
+     "grade": 0.0078,
+     "coords": [
+      [
+       35.64576,
+       139.735495
+      ],
+      [
+       35.645799,
+       139.735166
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 28.4,
+     "elev_start_m": 6.4,
+     "elev_end_m": 6.7,
+     "grade": 0.0082,
+     "coords": [
+      [
+       35.645799,
+       139.735166
+      ],
+      [
+       35.645815,
+       139.734853
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 29.0,
+     "elev_start_m": 6.7,
+     "elev_end_m": 6.8,
+     "grade": 0.0046,
+     "coords": [
+      [
+       35.645815,
+       139.734853
+      ],
+      [
+       35.645565,
+       139.734765
+      ]
+     ],
+     "suspect": false
+    },
+    {
+     "distance_m": 5.7,
+     "elev_start_m": 6.8,
+     "elev_end_m": 6.9,
+     "grade": 0.0176,
+     "coords": [
+      [
+       35.645565,
+       139.734765
+      ],
+      [
+       35.645532,
+       139.734717
+      ]
+     ],
+     "suspect": false
+    }
+   ],
+   "kind": "housing",
+   "sample_rent_yen": 92000,
+   "display_walk_min": 16
   }
  ]
 }

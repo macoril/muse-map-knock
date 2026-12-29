@@ -61,6 +61,14 @@ HOUSING = {
     "housing-q": {"name": "サンプル物件Q（神楽坂・坂の下）", "area": "神楽坂", "lat": 35.70875, "lon": 139.73264, "sample_rent_yen": 82000, "display_walk_min": 8},
     "housing-z": {"name": "サンプル物件Z（六本木・高台）", "area": "麻布十番〜六本木・元麻布", "lat": 35.66228, "lon": 139.72885, "sample_rent_yen": 118000, "display_walk_min": 14},
     "housing-w": {"name": "サンプル物件W（麻布十番・平坦）", "area": "麻布十番〜六本木・元麻布", "lat": 35.65423, "lon": 139.74539, "sample_rent_yen": 96000, "display_walk_min": 11},
+    # 2026-12-29 追加分（各エリア2件）: 公共地点から中間標高・未使用方位を機械選定。
+    # display_walk_min はルート実距離からの目安（追加時に実測距離で設定）
+    "housing-a": {"name": "サンプル物件A（目白・高台）", "area": "文京区 目白台〜音羽", "lat": 35.72647, "lon": 139.70526, "sample_rent_yen": 84000, "display_walk_min": 6},
+    "housing-b": {"name": "サンプル物件B（高田・低地寄り）", "area": "文京区 目白台〜音羽", "lat": 35.71520, "lon": 139.70295, "sample_rent_yen": 69000, "display_walk_min": 12},
+    "housing-c": {"name": "サンプル物件C（神楽坂・中腹）", "area": "神楽坂", "lat": 35.69969, "lon": 139.74542, "sample_rent_yen": 79000, "display_walk_min": 13},
+    "housing-d": {"name": "サンプル物件D（神楽坂・坂の下）", "area": "神楽坂", "lat": 35.70490, "lon": 139.74216, "sample_rent_yen": 75000, "display_walk_min": 10},
+    "housing-e": {"name": "サンプル物件E（南麻布・中腹）", "area": "麻布十番〜六本木・元麻布", "lat": 35.64975, "lon": 139.73077, "sample_rent_yen": 108000, "display_walk_min": 11},
+    "housing-f": {"name": "サンプル物件F（白金・平坦）", "area": "麻布十番〜六本木・元麻布", "lat": 35.64552, "lon": 139.73473, "sample_rent_yen": 92000, "display_walk_min": 15},
 }
 
 RESAMPLE_M = 30.0

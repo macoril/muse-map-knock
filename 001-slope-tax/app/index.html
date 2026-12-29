@@ -148,6 +148,11 @@ const PRESETS = {
   'ushigome-kagurazaka:shop': [['maibasu-edogawabashi','cups-kagurazaka','坂の下の安い店 vs 駅前'], ['famima-yarai','seven-edogawabashi-k','高台 vs 谷あい']],
   'kagurazaka:shop': [['maibasu-suidobashi','famima-ushigome','坂の下 vs 駅前'], ['lawson-wakamiya','famima-sakashita','高台の南 vs 谷あいの北']],
   'azabu-juban:shop': [['maibasu-motoazabu','seven-azabujuban','仙台坂の上の安い店 vs 駅前'], ['meijiya-roppongi','lawson-azabujuban','六本木の高台 vs 駅前']],
+  'mejiro:rent': [['housing-x','housing-b','坂の上 vs 低地寄り'], ['housing-a','housing-y','高台 vs 平坦']],
+  'gokokuji:rent': [['housing-x','housing-b','坂の上 vs 低地寄り'], ['housing-a','housing-y','高台 vs 平坦']],
+  'ushigome-kagurazaka:rent': [['housing-p','housing-q','坂の上 vs 坂の下'], ['housing-c','housing-d','中腹 vs 坂の下']],
+  'kagurazaka:rent': [['housing-p','housing-q','坂の上 vs 坂の下'], ['housing-c','housing-d','中腹 vs 坂の下']],
+  'azabu-juban:rent': [['housing-z','housing-w','高台 vs 平坦'], ['housing-e','housing-f','中腹 vs 平坦']],
 };
 const endId = r => r.route_id.split('__')[1];
 function applyPreset(idx){
@@ -351,13 +356,7 @@ async function init(){
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: '© OpenStreetMap contributors' }).addTo(map);
   }
   const stSel = $('start');
-  let lastArea = null, groups = '';
-  for (const [k, v] of Object.entries(DATA.starts)){
-    if (v.area !== lastArea){ if (lastArea !== null) groups += '</optgroup>'; groups += `<optgroup label="${v.area || ''}">`; lastArea = v.area; }
-    groups += `<option value="${k}">${v.name}</option>`;
-  }
-  if (lastArea !== null) groups += '</optgroup>';
-  stSel.innerHTML = groups;
+  stSel.innerHTML = Object.entries(DATA.starts).map(([k, v]) => `<option value="${k}">${v.name}</option>`).join('');
   stSel.value = state.start;
   stSel.onchange = () => { state.start = stSel.value; resetSelection(); render(); };
   $('pair-a').onchange = e => { state.selA = +e.target.value; if (state.selB === state.selA) state.selB = state.selA === 0 ? 1 : 0; render(); };
